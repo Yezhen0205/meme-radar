@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T14:54:17Z",
+  "updated_at": "2026-11-28T23:14:26Z",
   "status": "degraded",
-  "consecutive_failures": 26,
-  "last_success_at": "2026-11-28T14:54:17Z",
+  "consecutive_failures": 27,
+  "last_success_at": "2026-11-28T23:14:26Z",
   "alerts": [
-    "reddit 已连续 26 轮失败"
+    "reddit 已连续 27 轮失败"
   ],
   "sources": {
     "reddit": {
@@ -13,9 +13,9 @@
       "status": "blocked",
       "item_count": 0,
       "error": "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
-      "consecutive_failures": 26,
+      "consecutive_failures": 27,
       "last_success_at": "2026-11-17T15:21:48Z",
-      "last_attempt_at": "2026-11-28T14:54:17Z",
+      "last_attempt_at": "2026-11-28T23:14:26Z",
       "details": {
         "reason": "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss"
       }
@@ -26,8 +26,8 @@
       "item_count": 26,
       "error": "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded",
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-28T14:54:17Z",
-      "last_attempt_at": "2026-11-28T14:54:17Z",
+      "last_success_at": "2026-11-28T23:14:26Z",
+      "last_attempt_at": "2026-11-28T23:14:26Z",
       "details": {
         "topics": [
           {
@@ -61,8 +61,8 @@
       "item_count": 12,
       "error": null,
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-28T14:54:17Z",
-      "last_attempt_at": "2026-11-28T14:54:17Z",
+      "last_success_at": "2026-11-28T23:14:26Z",
+      "last_attempt_at": "2026-11-28T23:14:26Z",
       "details": {}
     },
     "x": {
@@ -103,22 +103,6 @@
     }
   },
   "history": [
-    {
-      "at": "2026-11-20T14:44:51Z",
-      "status": "degraded",
-      "items": 300,
-      "new": 11,
-      "sources": {
-        "reddit": "blocked",
-        "tieba": "degraded",
-        "trends": "ok"
-      },
-      "errors": [
-        "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
-        "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded"
-      ],
-      "broken_images": 0
-    },
     {
       "at": "2026-11-20T23:34:41Z",
       "status": "degraded",
@@ -412,6 +396,22 @@
       "status": "degraded",
       "items": 281,
       "new": 12,
+      "sources": {
+        "reddit": "blocked",
+        "tieba": "degraded",
+        "trends": "ok"
+      },
+      "errors": [
+        "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
+        "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded"
+      ],
+      "broken_images": 0
+    },
+    {
+      "at": "2026-11-28T23:14:26Z",
+      "status": "degraded",
+      "items": 280,
+      "new": 3,
       "sources": {
         "reddit": "blocked",
         "tieba": "degraded",
