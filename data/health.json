@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:13:34Z",
+  "updated_at": "2026-12-04T12:28:33Z",
   "status": "degraded",
-  "consecutive_failures": 35,
-  "last_success_at": "2026-12-03T19:13:34Z",
+  "consecutive_failures": 36,
+  "last_success_at": "2026-12-04T12:28:33Z",
   "alerts": [
-    "reddit 已连续 35 轮失败"
+    "reddit 已连续 36 轮失败"
   ],
   "sources": {
     "reddit": {
@@ -13,9 +13,9 @@
       "status": "blocked",
       "item_count": 0,
       "error": "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
-      "consecutive_failures": 35,
+      "consecutive_failures": 36,
       "last_success_at": "2026-11-17T15:21:48Z",
-      "last_attempt_at": "2026-12-03T19:13:34Z",
+      "last_attempt_at": "2026-12-04T12:28:33Z",
       "details": {
         "reason": "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss"
       }
@@ -23,11 +23,11 @@
     "tieba": {
       "name": "tieba",
       "status": "degraded",
-      "item_count": 24,
+      "item_count": 17,
       "error": "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-03T19:13:34Z",
-      "last_attempt_at": "2026-12-03T19:13:34Z",
+      "last_success_at": "2026-12-04T12:28:33Z",
+      "last_attempt_at": "2026-12-04T12:28:33Z",
       "details": {
         "topics": [
           {
@@ -43,13 +43,6 @@
             "status": "ok",
             "threads": 9,
             "added": 9
-          },
-          {
-            "topic_id": 28370552,
-            "topic": "瓶子君老婆开麦圈好感",
-            "status": "ok",
-            "threads": 7,
-            "added": 7
           }
         ],
         "degraded_reason": "thread_detail_403"
@@ -61,8 +54,8 @@
       "item_count": 12,
       "error": null,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-03T19:13:34Z",
-      "last_attempt_at": "2026-12-03T19:13:34Z",
+      "last_success_at": "2026-12-04T12:28:33Z",
+      "last_attempt_at": "2026-12-04T12:28:33Z",
       "details": {}
     },
     "x": {
@@ -103,22 +96,6 @@
     }
   },
   "history": [
-    {
-      "at": "2026-11-23T17:04:49Z",
-      "status": "degraded",
-      "items": 300,
-      "new": 6,
-      "sources": {
-        "reddit": "blocked",
-        "tieba": "degraded",
-        "trends": "ok"
-      },
-      "errors": [
-        "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
-        "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded"
-      ],
-      "broken_images": 0
-    },
     {
       "at": "2026-11-24T03:42:26Z",
       "status": "degraded",
@@ -411,6 +388,22 @@
       "at": "2026-12-03T19:13:34Z",
       "status": "degraded",
       "items": 107,
+      "new": 2,
+      "sources": {
+        "reddit": "blocked",
+        "tieba": "degraded",
+        "trends": "ok"
+      },
+      "errors": [
+        "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
+        "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded"
+      ],
+      "broken_images": 0
+    },
+    {
+      "at": "2026-12-04T12:28:33Z",
+      "status": "degraded",
+      "items": 101,
       "new": 2,
       "sources": {
         "reddit": "blocked",
