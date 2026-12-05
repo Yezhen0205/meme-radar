@@ -6,19 +6,19 @@
     "tagline": "Reddit × 百度贴吧，真实的梗图瀑布流。"
   },
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T12:28:33Z",
-  "checked_at": "2026-12-04T12:28:33Z",
+  "generated_at": "2026-12-05T00:30:08Z",
+  "checked_at": "2026-12-05T00:30:08Z",
   "stale": false,
   "stale_reason": "reddit 本次不可用，保留其历史数据",
   "partial": true,
   "health": {
     "schema_version": 1,
-    "updated_at": "2026-12-04T12:28:33Z",
+    "updated_at": "2026-12-05T00:30:08Z",
     "status": "degraded",
-    "consecutive_failures": 36,
-    "last_success_at": "2026-12-04T12:28:33Z",
+    "consecutive_failures": 37,
+    "last_success_at": "2026-12-05T00:30:08Z",
     "alerts": [
-      "reddit 已连续 36 轮失败"
+      "reddit 已连续 37 轮失败"
     ],
     "sources": {
       "reddit": {
@@ -26,9 +26,9 @@
         "status": "blocked",
         "item_count": 0,
         "error": "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
-        "consecutive_failures": 36,
+        "consecutive_failures": 37,
         "last_success_at": "2026-11-17T15:21:48Z",
-        "last_attempt_at": "2026-12-04T12:28:33Z",
+        "last_attempt_at": "2026-12-05T00:30:08Z",
         "details": {
           "reason": "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss"
         }
@@ -39,8 +39,8 @@
         "item_count": 17,
         "error": "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded",
         "consecutive_failures": 0,
-        "last_success_at": "2026-12-04T12:28:33Z",
-        "last_attempt_at": "2026-12-04T12:28:33Z",
+        "last_success_at": "2026-12-05T00:30:08Z",
+        "last_attempt_at": "2026-12-05T00:30:08Z",
         "details": {
           "topics": [
             {
@@ -67,8 +67,8 @@
         "item_count": 12,
         "error": null,
         "consecutive_failures": 0,
-        "last_success_at": "2026-12-04T12:28:33Z",
-        "last_attempt_at": "2026-12-04T12:28:33Z",
+        "last_success_at": "2026-12-05T00:30:08Z",
+        "last_attempt_at": "2026-12-05T00:30:08Z",
         "details": {}
       },
       "x": {
@@ -109,22 +109,6 @@
       }
     },
     "history": [
-      {
-        "at": "2026-11-24T03:42:26Z",
-        "status": "degraded",
-        "items": 300,
-        "new": 9,
-        "sources": {
-          "reddit": "blocked",
-          "tieba": "degraded",
-          "trends": "ok"
-        },
-        "errors": [
-          "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
-          "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded"
-        ],
-        "broken_images": 0
-      },
       {
         "at": "2026-11-24T16:50:52Z",
         "status": "degraded",
@@ -428,6 +412,22 @@
           "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded"
         ],
         "broken_images": 0
+      },
+      {
+        "at": "2026-12-05T00:30:08Z",
+        "status": "degraded",
+        "items": 91,
+        "new": 2,
+        "sources": {
+          "reddit": "blocked",
+          "tieba": "degraded",
+          "trends": "ok"
+        },
+        "errors": [
+          "HTTP 404 from https://www.reddit.com/r/okbuddyretard+196+AnimalsBeingDerps/new/.rss",
+          "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded"
+        ],
+        "broken_images": 0
       }
     ]
   },
@@ -435,15 +435,7 @@
     "status": "ok",
     "keywords": [
       {
-        "word": "黄仁勋",
-        "count": 8,
-        "sources": [
-          "hot"
-        ],
-        "score": 8
-      },
-      {
-        "word": "听证会",
+        "word": "特斯拉",
         "count": 5,
         "sources": [
           "hot"
@@ -451,7 +443,15 @@
         "score": 5
       },
       {
-        "word": "否认",
+        "word": "黄仁勋",
+        "count": 5,
+        "sources": [
+          "hot"
+        ],
+        "score": 5
+      },
+      {
+        "word": "fsd",
         "count": 4,
         "sources": [
           "hot"
@@ -459,7 +459,15 @@
         "score": 4
       },
       {
-        "word": "fsd",
+        "word": "珠海",
+        "count": 4,
+        "sources": [
+          "hot"
+        ],
+        "score": 4
+      },
+      {
+        "word": "监管部门",
         "count": 3,
         "sources": [
           "hot"
@@ -467,7 +475,7 @@
         "score": 3
       },
       {
-        "word": "股份",
+        "word": "要求",
         "count": 3,
         "sources": [
           "hot"
@@ -475,7 +483,7 @@
         "score": 3
       },
       {
-        "word": "豆瓣",
+        "word": "女儿",
         "count": 3,
         "sources": [
           "hot"
@@ -483,15 +491,7 @@
         "score": 3
       },
       {
-        "word": "压力",
-        "count": 3,
-        "sources": [
-          "hot"
-        ],
-        "score": 3
-      },
-      {
-        "word": "胡军",
+        "word": "伟达",
         "count": 3,
         "sources": [
           "hot"
@@ -507,23 +507,23 @@
         "score": 3
       },
       {
-        "word": "巡航",
-        "count": 3,
+        "word": "vogue",
+        "count": 2,
         "sources": [
           "hot"
         ],
-        "score": 3
+        "score": 2
       },
       {
-        "word": "a股",
-        "count": 3,
+        "word": "保健品",
+        "count": 2,
         "sources": [
           "hot"
         ],
-        "score": 3
+        "score": 2
       },
       {
-        "word": "deepseek",
+        "word": "数百人",
         "count": 2,
         "sources": [
           "hot"
@@ -571,7 +571,7 @@
     {
       "source": "tieba",
       "status": "degraded",
-      "item_count": 101,
+      "item_count": 91,
       "error": "帖子详情页对自动请求返回 403；当前使用公开热点页的帖子摘要、原帖链接和图片，已标记为 degraded",
       "details": {
         "topics": [
@@ -669,14 +669,14 @@
     "ok": false,
     "status": "degraded",
     "items_new": 2,
-    "items_updated": 6,
-    "items_total": 101,
+    "items_updated": 10,
+    "items_total": 91,
     "duplicate_posts": 0,
     "groups": 2,
     "images_checked": 17,
     "images_broken": 0,
-    "images_hashed": 17,
-    "duration_ms": 105095,
+    "images_hashed": 15,
+    "duration_ms": 82445,
     "sources_ok": 1,
     "sources_blocked": 1
   },
@@ -697,12 +697,12 @@
       "title": "我C啊，这真的假的",
       "summary": "睡觉之前想着找点东西飞机入睡，结果刷到这么个帖子 我到现在一直是云游戏，有没有玩过的大手子过来说说，这老外说的是真的吗？😧",
       "post_url": "https://tieba.baidu.com/p/11242373587",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=ca5ec568be1986184147ef8c7aed2e69/08fa513d269759ee442820c2f4fb43166d22dfbb.jpg?tbpicau=2026-12-06-05_cfbda9fc20f9d913fd7feeaceaf96e34",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=a88dd2bf8f177f3e1034fe0f40f44afa/08fa513d269759ee442820c2f4fb43166d22dfbb.jpg?tbpicau=2026-12-06-05_47d7e62df5710a583246ceeda7a0ad43",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=ca5ec568be1986184147ef8c7aed2e69/08fa513d269759ee442820c2f4fb43166d22dfbb.jpg?tbpicau=2026-12-07-05_eec4899a7a0ea96e5060fcc2607db325",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=a88dd2bf8f177f3e1034fe0f40f44afa/08fa513d269759ee442820c2f4fb43166d22dfbb.jpg?tbpicau=2026-12-07-05_5be7c13e35e6e8f14874ef5987662a91",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=ca5ec568be1986184147ef8c7aed2e69/08fa513d269759ee442820c2f4fb43166d22dfbb.jpg?tbpicau=2026-12-06-05_cfbda9fc20f9d913fd7feeaceaf96e34",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=a88dd2bf8f177f3e1034fe0f40f44afa/08fa513d269759ee442820c2f4fb43166d22dfbb.jpg?tbpicau=2026-12-06-05_47d7e62df5710a583246ceeda7a0ad43",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=ca5ec568be1986184147ef8c7aed2e69/08fa513d269759ee442820c2f4fb43166d22dfbb.jpg?tbpicau=2026-12-07-05_eec4899a7a0ea96e5060fcc2607db325",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=a88dd2bf8f177f3e1034fe0f40f44afa/08fa513d269759ee442820c2f4fb43166d22dfbb.jpg?tbpicau=2026-12-07-05_5be7c13e35e6e8f14874ef5987662a91",
           "width": null,
           "height": null
         }
@@ -711,23 +711,23 @@
       "collected_at": "2026-12-01T13:40:06Z",
       "time_source": "collection",
       "score": null,
-      "comment_count": 943,
+      "comment_count": 941,
       "tags": [
         "贴吧",
         "GTA6重大更新来了",
         "gta6吧"
       ],
-      "content_hash": "a81588eb4b3eff13d1dcbbaf0337cee61ba23bf8",
+      "content_hash": "1cebdbf9ecce91b6821a11e662e93336b508cd84",
       "image_hash": "f9775d75193fefe8",
-      "image_id": "d8fd8aa30795749a",
+      "image_id": "9bf7d3c8fc681681",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
       "image_width": 580,
       "image_height": 2134,
-      "rank_score": 102.9,
+      "rank_score": 95.7,
       "rank_basis": "recency+comments",
       "group_id": "0b0047e02989",
       "group_size": 2,
@@ -736,7 +736,7 @@
           "source": "tieba",
           "source_name": "百度贴吧",
           "post_url": "https://tieba.baidu.com/p/11243914149",
-          "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=ed09b0d630094b36db921be593cd7c00/9925bc315c6034a8827bf6888d1349540923761a.jpg?tbpicau=2026-12-06-05_b4b27a9220be800c31c7f657793b7c93",
+          "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=ed09b0d630094b36db921be593cd7c00/9925bc315c6034a8827bf6888d1349540923761a.jpg?tbpicau=2026-12-07-05_d15ee0ed5a46dd32299709ebbd5cbcf8",
           "title": "真移除了这么多东西吗"
         }
       ],
@@ -754,12 +754,12 @@
       "title": "又在幻想上pc会变好评？到时候上pc只会骂的人更多",
       "summary": "环大陆差评这一块，全球主机玩家占比最少的国内市场反而给出了最好的幽默评价",
       "post_url": "https://tieba.baidu.com/p/11220506865",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=679e0e763ef0f736d8fe4c093a54b382/e924b899a9014c08a2fc10ac4c7b02087af4f4f0.jpg?tbpicau=2026-12-06-05_3c4001b7317f712fc28fa3b13a82b3ca",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=5ea2dc30f5de9c82a665fb8d5cbaf137/e924b899a9014c08a2fc10ac4c7b02087af4f4f0.jpg?tbpicau=2026-12-06-05_7683dd60d2968f4a6cc795fa72e42d8c",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=679e0e763ef0f736d8fe4c093a54b382/e924b899a9014c08a2fc10ac4c7b02087af4f4f0.jpg?tbpicau=2026-12-07-05_c4fe8d227be265ff88a67145507e1775",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=5ea2dc30f5de9c82a665fb8d5cbaf137/e924b899a9014c08a2fc10ac4c7b02087af4f4f0.jpg?tbpicau=2026-12-07-05_ef776e97e83cac088b7e5958731c1a94",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=679e0e763ef0f736d8fe4c093a54b382/e924b899a9014c08a2fc10ac4c7b02087af4f4f0.jpg?tbpicau=2026-12-06-05_3c4001b7317f712fc28fa3b13a82b3ca",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=5ea2dc30f5de9c82a665fb8d5cbaf137/e924b899a9014c08a2fc10ac4c7b02087af4f4f0.jpg?tbpicau=2026-12-06-05_7683dd60d2968f4a6cc795fa72e42d8c",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=679e0e763ef0f736d8fe4c093a54b382/e924b899a9014c08a2fc10ac4c7b02087af4f4f0.jpg?tbpicau=2026-12-07-05_c4fe8d227be265ff88a67145507e1775",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=5ea2dc30f5de9c82a665fb8d5cbaf137/e924b899a9014c08a2fc10ac4c7b02087af4f4f0.jpg?tbpicau=2026-12-07-05_ef776e97e83cac088b7e5958731c1a94",
           "width": null,
           "height": null
         }
@@ -774,17 +774,17 @@
         "GTA6重大更新来了",
         "gta6吧"
       ],
-      "content_hash": "0ad4333ad7aac8d1983b1cbefebce56ab899312a",
+      "content_hash": "0ede3d6a5dc18470f19c72d396a5def73cd32c1a",
       "image_hash": "8e82804cdc828030",
-      "image_id": "10ecaf24b0dea2ec",
+      "image_id": "26d4597e8ef39086",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
       "image_width": 580,
       "image_height": 1261,
-      "rank_score": 102.9,
+      "rank_score": 95.7,
       "rank_basis": "recency+comments",
       "group_id": "ef70b7d79260",
       "group_size": 1,
@@ -803,18 +803,18 @@
       "title": "GTA6:8/10 食之无味，弃之可惜",
       "summary": "昨晚玩到6代抄袭5代闪电突袭那个任务，进度88% 我的评价是可以直接开喷剧情：立不住的人设、没有矛盾冲突没有看点、莫名其妙的支线、毫无意义的绕圈子行为。 OL式的灌水对话，不，甚至OL也有末日豪劫、名钻赌场这种级别的线上剧情，连OL剧情都不如。 先说最大的问题，杰森的人设，如果不是编剧刻意为之那说明这人智商真的很低。整部游戏的作用就是露西娅脑控的机器人，你看不到这人有任何自己的想法，只会cool、ok、sure。前期还能看到杰森",
       "post_url": "https://tieba.baidu.com/p/11243097821",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c52dc868be1986184147ef8c7aed2e69/08fa513d269759ee4b5b2dc2f4fb43166d22dfb4.jpg?tbpicau=2026-12-06-05_d05f2a1f6b6bd8f01631bee969a2b164",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=a7fedfbf8f177f3e1034fe0f40f44afa/08fa513d269759ee4b5b2dc2f4fb43166d22dfb4.jpg?tbpicau=2026-12-06-05_3a4ca93f65cf81122b523b086a6d9103",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c52dc868be1986184147ef8c7aed2e69/08fa513d269759ee4b5b2dc2f4fb43166d22dfb4.jpg?tbpicau=2026-12-07-05_1a71f60d559054c902fab667972b17b7",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=a7fedfbf8f177f3e1034fe0f40f44afa/08fa513d269759ee4b5b2dc2f4fb43166d22dfb4.jpg?tbpicau=2026-12-07-05_17638bdc412bf2a97d2c5583f449e54d",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c52dc868be1986184147ef8c7aed2e69/08fa513d269759ee4b5b2dc2f4fb43166d22dfb4.jpg?tbpicau=2026-12-06-05_d05f2a1f6b6bd8f01631bee969a2b164",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=a7fedfbf8f177f3e1034fe0f40f44afa/08fa513d269759ee4b5b2dc2f4fb43166d22dfb4.jpg?tbpicau=2026-12-06-05_3a4ca93f65cf81122b523b086a6d9103",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c52dc868be1986184147ef8c7aed2e69/08fa513d269759ee4b5b2dc2f4fb43166d22dfb4.jpg?tbpicau=2026-12-07-05_1a71f60d559054c902fab667972b17b7",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=a7fedfbf8f177f3e1034fe0f40f44afa/08fa513d269759ee4b5b2dc2f4fb43166d22dfb4.jpg?tbpicau=2026-12-07-05_17638bdc412bf2a97d2c5583f449e54d",
           "width": null,
           "height": null
         },
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=d48f4f948def76093c0b99971edca301/e0fe9925bc315c60ecd320e6cbb1cb1349547771.jpg?tbpicau=2026-12-06-05_a16554b93e4483183ac75fc0c09b5cbb",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=d2007c313df40ad115e4c5e1671760e2/e0fe9925bc315c60ecd320e6cbb1cb1349547771.jpg?tbpicau=2026-12-06-05_57631c644899e3f8c3a0f97b848d5d35",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=d48f4f948def76093c0b99971edca301/e0fe9925bc315c60ecd320e6cbb1cb1349547771.jpg?tbpicau=2026-12-07-05_c3fe9a9ff7822e6b5459554318421270",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=d2007c313df40ad115e4c5e1671760e2/e0fe9925bc315c60ecd320e6cbb1cb1349547771.jpg?tbpicau=2026-12-07-05_60481948b3a12c5127f797453cf38c9c",
           "width": null,
           "height": null
         }
@@ -829,17 +829,17 @@
         "GTA6重大更新来了",
         "gta6吧"
       ],
-      "content_hash": "8debc2a5fadb7ac72d802c45dfffea75195d473d",
+      "content_hash": "ad275c93b95b69fce77c9ce6a096c42c9c516961",
       "image_hash": "2626908084848480",
-      "image_id": "e227eb41d1cd3b07",
+      "image_id": "e20917f24bb22d23",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
       "image_width": 579,
       "image_height": 136,
-      "rank_score": 102.9,
+      "rank_score": 95.7,
       "rank_basis": "recency+comments",
       "group_id": "d4441cbca81d",
       "group_size": 1,
@@ -858,18 +858,18 @@
       "title": "不能买车确实是退步啊",
       "summary": "这还有人硬洗，这么喜欢去街上碰运气？ 还有多车位车库也没了，喜欢我一辆摩托车占一个车库吗，还有自行车也获取不了",
       "post_url": "https://tieba.baidu.com/p/11237829913",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=e2c81b1a4ff79052ef1f47363cf2d738/10385343fbf2b211517fed478c8065380cd78e62.jpg?tbpicau=2026-12-06-05_425de268502daada999db546ba77eebb",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=0af98c7aeb4bd11304cdb5306a94d532/10385343fbf2b211517fed478c8065380cd78e62.jpg?tbpicau=2026-12-06-05_829967ddae88eb667173e3fcf7762944",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=e2c81b1a4ff79052ef1f47363cf2d738/10385343fbf2b211517fed478c8065380cd78e62.jpg?tbpicau=2026-12-07-05_a0d0d72d2d29395f23af05df5863b451",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=0af98c7aeb4bd11304cdb5306a94d532/10385343fbf2b211517fed478c8065380cd78e62.jpg?tbpicau=2026-12-07-05_ff0f58e91519b8e8278e86fbf1665ad2",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=e2c81b1a4ff79052ef1f47363cf2d738/10385343fbf2b211517fed478c8065380cd78e62.jpg?tbpicau=2026-12-06-05_425de268502daada999db546ba77eebb",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=0af98c7aeb4bd11304cdb5306a94d532/10385343fbf2b211517fed478c8065380cd78e62.jpg?tbpicau=2026-12-06-05_829967ddae88eb667173e3fcf7762944",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=e2c81b1a4ff79052ef1f47363cf2d738/10385343fbf2b211517fed478c8065380cd78e62.jpg?tbpicau=2026-12-07-05_a0d0d72d2d29395f23af05df5863b451",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=0af98c7aeb4bd11304cdb5306a94d532/10385343fbf2b211517fed478c8065380cd78e62.jpg?tbpicau=2026-12-07-05_ff0f58e91519b8e8278e86fbf1665ad2",
           "width": null,
           "height": null
         },
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=5528b6c15c4c510faec4e21250582528/0cf431adcbef7609995af19668dda3cc7cd99e62.jpg?tbpicau=2026-12-06-05_e9ef28b5cd123a5ec8c9c81c5493e76a",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=d839ee20adc4b7453494b514ffc76f2a/0cf431adcbef7609995af19668dda3cc7cd99e62.jpg?tbpicau=2026-12-06-05_41e8e6c0cf538731e86fe6c5a7508893",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=5528b6c15c4c510faec4e21250582528/0cf431adcbef7609995af19668dda3cc7cd99e62.jpg?tbpicau=2026-12-07-05_5028f83d04f6ba701ab828180f1c89b1",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=d839ee20adc4b7453494b514ffc76f2a/0cf431adcbef7609995af19668dda3cc7cd99e62.jpg?tbpicau=2026-12-07-05_93f2e5c00c1565efca7e74d7dc7753d7",
           "width": null,
           "height": null
         }
@@ -884,17 +884,17 @@
         "GTA6重大更新来了",
         "gta6吧"
       ],
-      "content_hash": "63ac36720fb407539f3639a2bddc2cab6471c4f1",
+      "content_hash": "cdb6839a4a6dafb9bd17ef49507dbe06a4acec67",
       "image_hash": "6953152d53152d4b",
-      "image_id": "f9304962a1ee4565",
+      "image_id": "63a16addde4c9039",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
       "image_width": 580,
       "image_height": 354,
-      "rank_score": 102.5,
+      "rank_score": 95.4,
       "rank_basis": "recency+comments",
       "group_id": "3fc12b033674",
       "group_size": 1,
@@ -913,24 +913,24 @@
       "title": "这个人对gta6的评价应该是目前为止最中肯客观的了！",
       "summary": "说的很有道理",
       "post_url": "https://tieba.baidu.com/p/11231750129",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=981b2c1b094a20a4311e3ccfa0529847/e950352ac65c1038884ebacbf4119313b07e8983.jpg?tbpicau=2026-12-06-05_b23989eeb255615665fd6d2ead68bf05",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=d429039e9f33c895a67e9a79e12802cd/e950352ac65c1038884ebacbf4119313b07e8983.jpg?tbpicau=2026-12-06-05_e92b3eba772013d8ed5be77097cca768",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=981b2c1b094a20a4311e3ccfa0529847/e950352ac65c1038884ebacbf4119313b07e8983.jpg?tbpicau=2026-12-07-05_22565af0459b9c3340d2bfa68eaca09e",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=d429039e9f33c895a67e9a79e12802cd/e950352ac65c1038884ebacbf4119313b07e8983.jpg?tbpicau=2026-12-07-05_d5f263ed0231ec3a380676cdc3bd9dbb",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=981b2c1b094a20a4311e3ccfa0529847/e950352ac65c1038884ebacbf4119313b07e8983.jpg?tbpicau=2026-12-06-05_b23989eeb255615665fd6d2ead68bf05",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=d429039e9f33c895a67e9a79e12802cd/e950352ac65c1038884ebacbf4119313b07e8983.jpg?tbpicau=2026-12-06-05_e92b3eba772013d8ed5be77097cca768",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=981b2c1b094a20a4311e3ccfa0529847/e950352ac65c1038884ebacbf4119313b07e8983.jpg?tbpicau=2026-12-07-05_22565af0459b9c3340d2bfa68eaca09e",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=d429039e9f33c895a67e9a79e12802cd/e950352ac65c1038884ebacbf4119313b07e8983.jpg?tbpicau=2026-12-07-05_d5f263ed0231ec3a380676cdc3bd9dbb",
           "width": null,
           "height": null
         },
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=b12f0e7366a446237ecaa56aa8227246/352ac65c1038534327fff328d513b07eca808883.jpg?tbpicau=2026-12-06-05_da6106910788a85b4677803085978fe8",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=9eaa980a8e95d143da76e62143cbf33f/352ac65c1038534327fff328d513b07eca808883.jpg?tbpicau=2026-12-06-05_e78b0a2c34037db9476ae152faf39433",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=b12f0e7366a446237ecaa56aa8227246/352ac65c1038534327fff328d513b07eca808883.jpg?tbpicau=2026-12-07-05_0756ab1ac195a1362769fe6c4e5bd107",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=9eaa980a8e95d143da76e62143cbf33f/352ac65c1038534327fff328d513b07eca808883.jpg?tbpicau=2026-12-07-05_f2326052c77b0fd84977c2462cf40e4a",
           "width": null,
           "height": null
         },
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=f09a18d77b6d55fbc5c6762e5d224f40/36d3d539b6003af3ec8aa869732ac65c1038b683.jpg?tbpicau=2026-12-06-05_4f0259011086a42ab21f32cd49241ffe",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e3f7a7f43d899e51788e3816729ca80e/36d3d539b6003af3ec8aa869732ac65c1038b683.jpg?tbpicau=2026-12-06-05_6790702f7b92ebbba90652a80f5c5415",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=f09a18d77b6d55fbc5c6762e5d224f40/36d3d539b6003af3ec8aa869732ac65c1038b683.jpg?tbpicau=2026-12-07-05_a74416ac073c95999087ed5555dafaf9",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e3f7a7f43d899e51788e3816729ca80e/36d3d539b6003af3ec8aa869732ac65c1038b683.jpg?tbpicau=2026-12-07-05_d28ed4b6a2b97997202e2131330ef21a",
           "width": null,
           "height": null
         }
@@ -945,17 +945,17 @@
         "GTA6重大更新来了",
         "gta6吧"
       ],
-      "content_hash": "dec9f60050d4756e5e328be28a71acbbd0f9d053",
+      "content_hash": "b626af33c07690ab3b16483540ca921d1086f6bd",
       "image_hash": "795f3d656933416d",
-      "image_id": "94cdc2bf266ade90",
+      "image_id": "6a9eba2eeb9e2c2a",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
       "image_width": 580,
       "image_height": 1257,
-      "rank_score": 101.9,
+      "rank_score": 94.8,
       "rank_basis": "recency+comments",
       "group_id": "58562f83ae80",
       "group_size": 1,
@@ -974,24 +974,24 @@
       "title": "为什么说这不是GTA，就一句话道破",
       "summary": "先放个图，免得被说云小鬼",
       "post_url": "https://tieba.baidu.com/p/11244431771",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=afc734d468738bd4c421b239918a876c/55fbb2fb43166d223a395e9d002309f79052d269.jpg?tbpicau=2026-12-06-05_44f01d18bee10701c8ec5e813fa15eee",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc4e0ef67dc79f3d8fe1e6328a9abc2c/55fbb2fb43166d223a395e9d002309f79052d269.jpg?tbpicau=2026-12-06-05_4272f646bc5178d416898882ed499c5b",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=afc734d468738bd4c421b239918a876c/55fbb2fb43166d223a395e9d002309f79052d269.jpg?tbpicau=2026-12-07-05_70733f0f84f0e228661705b16d229db0",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc4e0ef67dc79f3d8fe1e6328a9abc2c/55fbb2fb43166d223a395e9d002309f79052d269.jpg?tbpicau=2026-12-07-05_aa1689358e051cb91f412804a8494877",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=afc734d468738bd4c421b239918a876c/55fbb2fb43166d223a395e9d002309f79052d269.jpg?tbpicau=2026-12-06-05_44f01d18bee10701c8ec5e813fa15eee",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc4e0ef67dc79f3d8fe1e6328a9abc2c/55fbb2fb43166d223a395e9d002309f79052d269.jpg?tbpicau=2026-12-06-05_4272f646bc5178d416898882ed499c5b",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=afc734d468738bd4c421b239918a876c/55fbb2fb43166d223a395e9d002309f79052d269.jpg?tbpicau=2026-12-07-05_70733f0f84f0e228661705b16d229db0",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc4e0ef67dc79f3d8fe1e6328a9abc2c/55fbb2fb43166d223a395e9d002309f79052d269.jpg?tbpicau=2026-12-07-05_aa1689358e051cb91f412804a8494877",
           "width": null,
           "height": null
         },
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c38113b8c60a19d8cb03840d03fa82c9/8794a4c27d1ed21b01ca64eceb6eddc451da3fb3.jpg?tbpicau=2026-12-06-05_614dd277f6a23e918e6b7eaad16df52a",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=39edaa00f0003af34dbade620511b761/8794a4c27d1ed21b01ca64eceb6eddc451da3fb3.jpg?tbpicau=2026-12-06-05_9dbf8c00945e81773ec909388c1974e1",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c38113b8c60a19d8cb03840d03fa82c9/8794a4c27d1ed21b01ca64eceb6eddc451da3fb3.jpg?tbpicau=2026-12-07-05_4274f7dc12b9c3fc016d5e250441118d",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=39edaa00f0003af34dbade620511b761/8794a4c27d1ed21b01ca64eceb6eddc451da3fb3.jpg?tbpicau=2026-12-07-05_8a5988108ebf2d72ca8aa0fd92bd4ba0",
           "width": null,
           "height": null
         },
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=909fb228348b4710ce2ffdc4f3cec3b2/d143ad4bd11373f0a83c2596e20f4bfbfbed04b3.jpg?tbpicau=2026-12-06-05_093322cdaa0ceb7c17490b5acd996fd2",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=5c37340feaaf2eddd4f14bebbd2b70d4/d143ad4bd11373f0a83c2596e20f4bfbfbed04b3.jpg?tbpicau=2026-12-06-05_307cb682138a580c9f84d450471394ce",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=909fb228348b4710ce2ffdc4f3cec3b2/d143ad4bd11373f0a83c2596e20f4bfbfbed04b3.jpg?tbpicau=2026-12-07-05_62b45c5b9952c41f930c1310b416b570",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=5c37340feaaf2eddd4f14bebbd2b70d4/d143ad4bd11373f0a83c2596e20f4bfbfbed04b3.jpg?tbpicau=2026-12-07-05_fa59ebf6aa90d5a3ea231e389dcba61f",
           "width": null,
           "height": null
         }
@@ -1006,17 +1006,17 @@
         "GTA6重大更新来了",
         "gta6吧"
       ],
-      "content_hash": "29a331e11eaad0ca19bd2153e0ba7407b52dccd4",
+      "content_hash": "3373f368b36e0a075a08ab346eb732b44a4c5e5d",
       "image_hash": "3331333313131353",
-      "image_id": "9be7f87808289d24",
+      "image_id": "ec98b34affb803ff",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
       "image_width": 580,
       "image_height": 408,
-      "rank_score": 101.1,
+      "rank_score": 93.9,
       "rank_basis": "recency+comments",
       "group_id": "0fa6f0455d1d",
       "group_size": 1,
@@ -1035,12 +1035,12 @@
       "title": "gta6大型更新来了",
       "summary": "",
       "post_url": "https://tieba.baidu.com/p/11244648421",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=7e8026bbf4b7d0a27bc90495fbee760d/94eef01f3a292df5334ae61cfa315c6034a8732a.jpg?tbpicau=2026-12-06-05_22a476bd7be2acc589bbb75a61b0da26",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7ab5333128061d957d46353a4bcf7bec/94eef01f3a292df5334ae61cfa315c6034a8732a.jpg?tbpicau=2026-12-06-05_eb6ac6895c05a8afb079087abf6976dd",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=7e8026bbf4b7d0a27bc90495fbee760d/94eef01f3a292df5334ae61cfa315c6034a8732a.jpg?tbpicau=2026-12-07-05_3debdbc3b1c65e9fb9bace2eaec85dbd",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7ab5333128061d957d46353a4bcf7bec/94eef01f3a292df5334ae61cfa315c6034a8732a.jpg?tbpicau=2026-12-07-05_e462ce22fa344a49df8102a53deab8b9",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=7e8026bbf4b7d0a27bc90495fbee760d/94eef01f3a292df5334ae61cfa315c6034a8732a.jpg?tbpicau=2026-12-06-05_22a476bd7be2acc589bbb75a61b0da26",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7ab5333128061d957d46353a4bcf7bec/94eef01f3a292df5334ae61cfa315c6034a8732a.jpg?tbpicau=2026-12-06-05_eb6ac6895c05a8afb079087abf6976dd",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=7e8026bbf4b7d0a27bc90495fbee760d/94eef01f3a292df5334ae61cfa315c6034a8732a.jpg?tbpicau=2026-12-07-05_3debdbc3b1c65e9fb9bace2eaec85dbd",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7ab5333128061d957d46353a4bcf7bec/94eef01f3a292df5334ae61cfa315c6034a8732a.jpg?tbpicau=2026-12-07-05_e462ce22fa344a49df8102a53deab8b9",
           "width": null,
           "height": null
         }
@@ -1055,19 +1055,19 @@
         "GTA6重大更新来了",
         "gta6吧"
       ],
-      "content_hash": "4bbae7a0abe0c28e82fd04297d804192c1692928",
-      "image_hash": "4e7f755f3f7f7f7f",
-      "image_id": "ec6d64820de1aa0c",
+      "content_hash": "cdd6def0780d452cd909765276fde1931219e2b3",
+      "image_hash": null,
+      "image_id": "65fe5f5e9a3ed0c4",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
-      "image_width": 580,
-      "image_height": 6608,
-      "rank_score": 100.6,
+      "image_width": null,
+      "image_height": null,
+      "rank_score": 93.4,
       "rank_basis": "recency+comments",
-      "group_id": "a753cabe263e",
+      "group_id": "65fe5f5e9a3e",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -1098,7 +1098,7 @@
       "collected_at": "2026-11-29T14:53:47Z",
       "time_source": "collection",
       "score": null,
-      "comment_count": 1521,
+      "comment_count": 1526,
       "tags": [
         "贴吧",
         "灭霸你想要的娃娃有回音了",
@@ -1114,64 +1114,13 @@
       "image_error": null,
       "image_width": 554,
       "image_height": 738,
-      "rank_score": 75.0,
+      "rank_score": 67.9,
       "rank_basis": "recency+comments",
       "group_id": "eefc00607e3b",
       "group_size": 1,
       "related": [],
       "source_stale": false,
       "trending": []
-    },
-    {
-      "id": "tieba:0d7c017e6ecaa8a9",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11235975386",
-      "source_name": "百度贴吧",
-      "community": "deepseek吧",
-      "title": "阿里巴巴是个内行",
-      "summary": "没绷住",
-      "post_url": "https://tieba.baidu.com/p/11235975386",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=66545f1a9b54564ee565e43183de9cde/01fc2ad7277f9e2f28087e015930e924b899f377.jpg?tbpicau=2026-12-03-05_b525eae284ad2436de5bc3ca015d5a9e",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=4f597314922a283443a634096b8eb8d7/01fc2ad7277f9e2f28087e015930e924b899f377.jpg?tbpicau=2026-12-03-05_6a68820d678c07f7620b44cd6265335c",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=66545f1a9b54564ee565e43183de9cde/01fc2ad7277f9e2f28087e015930e924b899f377.jpg?tbpicau=2026-12-03-05_b525eae284ad2436de5bc3ca015d5a9e",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=4f597314922a283443a634096b8eb8d7/01fc2ad7277f9e2f28087e015930e924b899f377.jpg?tbpicau=2026-12-03-05_6a68820d678c07f7620b44cd6265335c",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-28T14:54:17Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 333,
-      "tags": [
-        "贴吧",
-        "千问认领二创拟人形象",
-        "deepseek吧"
-      ],
-      "content_hash": "684072b7edb71d33a065303ae7a136bdb278e880",
-      "image_hash": "8492965ee0b08880",
-      "image_id": "e32354b114f24e97",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-30T18:02:17Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 369,
-      "rank_score": 72.7,
-      "rank_basis": "recency+comments+trend",
-      "group_id": "76c0ec5683b8",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": [
-        "deepseek"
-      ]
     },
     {
       "id": "tieba:abff6e0e82715467",
@@ -1220,7 +1169,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 773,
-      "rank_score": 71.5,
+      "rank_score": 64.3,
       "rank_basis": "recency+comments",
       "group_id": "3cfca15150eb",
       "group_size": 1,
@@ -1270,7 +1219,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 355,
-      "rank_score": 69.1,
+      "rank_score": 62.0,
       "rank_basis": "recency+comments",
       "group_id": "b9461194cf70",
       "group_size": 1,
@@ -1319,7 +1268,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 261,
-      "rank_score": 69.1,
+      "rank_score": 62.0,
       "rank_basis": "recency+comments",
       "group_id": "477065c3cde2",
       "group_size": 1,
@@ -1368,7 +1317,7 @@
       "image_error": null,
       "image_width": 579,
       "image_height": 326,
-      "rank_score": 69.1,
+      "rank_score": 62.0,
       "rank_basis": "recency+comments",
       "group_id": "11222222bf24",
       "group_size": 1,
@@ -1417,7 +1366,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 760,
-      "rank_score": 66.5,
+      "rank_score": 59.3,
       "rank_basis": "recency+comments",
       "group_id": "625197c69d15",
       "group_size": 1,
@@ -1466,7 +1415,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 326,
-      "rank_score": 66.3,
+      "rank_score": 59.2,
       "rank_basis": "recency+comments",
       "group_id": "014b00c6287e",
       "group_size": 1,
@@ -1515,7 +1464,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 655,
-      "rank_score": 63.7,
+      "rank_score": 56.5,
       "rank_basis": "recency+comments",
       "group_id": "8db17aad4d29",
       "group_size": 1,
@@ -1564,9 +1513,58 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 264,
-      "rank_score": 63.5,
+      "rank_score": 56.3,
       "rank_basis": "recency+comments",
       "group_id": "b3d9eb615c87",
+      "group_size": 1,
+      "related": [],
+      "source_stale": false,
+      "trending": []
+    },
+    {
+      "id": "tieba:0d7c017e6ecaa8a9",
+      "content_type": "image",
+      "authenticity": "real",
+      "source": "tieba",
+      "source_id": "11235975386",
+      "source_name": "百度贴吧",
+      "community": "deepseek吧",
+      "title": "阿里巴巴是个内行",
+      "summary": "没绷住",
+      "post_url": "https://tieba.baidu.com/p/11235975386",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=66545f1a9b54564ee565e43183de9cde/01fc2ad7277f9e2f28087e015930e924b899f377.jpg?tbpicau=2026-12-03-05_b525eae284ad2436de5bc3ca015d5a9e",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=4f597314922a283443a634096b8eb8d7/01fc2ad7277f9e2f28087e015930e924b899f377.jpg?tbpicau=2026-12-03-05_6a68820d678c07f7620b44cd6265335c",
+      "images": [
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=66545f1a9b54564ee565e43183de9cde/01fc2ad7277f9e2f28087e015930e924b899f377.jpg?tbpicau=2026-12-03-05_b525eae284ad2436de5bc3ca015d5a9e",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=4f597314922a283443a634096b8eb8d7/01fc2ad7277f9e2f28087e015930e924b899f377.jpg?tbpicau=2026-12-03-05_6a68820d678c07f7620b44cd6265335c",
+          "width": null,
+          "height": null
+        }
+      ],
+      "created_at": null,
+      "collected_at": "2026-11-28T14:54:17Z",
+      "time_source": "collection",
+      "score": null,
+      "comment_count": 333,
+      "tags": [
+        "贴吧",
+        "千问认领二创拟人形象",
+        "deepseek吧"
+      ],
+      "content_hash": "684072b7edb71d33a065303ae7a136bdb278e880",
+      "image_hash": "8492965ee0b08880",
+      "image_id": "e32354b114f24e97",
+      "status": "active",
+      "image_status": "ok",
+      "image_http_status": 206,
+      "image_checked_at": "2026-11-30T18:02:17Z",
+      "image_error": null,
+      "image_width": 580,
+      "image_height": 369,
+      "rank_score": 53.6,
+      "rank_basis": "recency+comments",
+      "group_id": "76c0ec5683b8",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -1583,12 +1581,12 @@
       "title": "你们要看的灭霸来了#灭霸AI二创带火富兰克林娃娃吧##灭霸你想要的娃娃有回音了#",
       "summary": "",
       "post_url": "https://tieba.baidu.com/p/11241474451",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D960%3Bq%3D80/sign=debe92260734970a47731c29a5f1a0f5/10dfa9ec8a13632714bd983ad78fa0ec08fac763.jpg?tbpicau=2026-12-15-05_537edccaf2031682528374c97cdf9fda",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D960%3Bq%3D80/sign=debe92260734970a47731c29a5f1a0f5/10dfa9ec8a13632714bd983ad78fa0ec08fac763.jpg?tbpicau=2026-12-15-05_537edccaf2031682528374c97cdf9fda",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D960%3Bq%3D80/sign=debe92260734970a47731c29a5f1a0f5/10dfa9ec8a13632714bd983ad78fa0ec08fac763.jpg?tbpicau=2026-12-16-05_28260d735240ee8f4a3a4774952bad58",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D960%3Bq%3D80/sign=debe92260734970a47731c29a5f1a0f5/10dfa9ec8a13632714bd983ad78fa0ec08fac763.jpg?tbpicau=2026-12-16-05_28260d735240ee8f4a3a4774952bad58",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D960%3Bq%3D80/sign=debe92260734970a47731c29a5f1a0f5/10dfa9ec8a13632714bd983ad78fa0ec08fac763.jpg?tbpicau=2026-12-15-05_537edccaf2031682528374c97cdf9fda",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D960%3Bq%3D80/sign=debe92260734970a47731c29a5f1a0f5/10dfa9ec8a13632714bd983ad78fa0ec08fac763.jpg?tbpicau=2026-12-15-05_537edccaf2031682528374c97cdf9fda",
+          "url": "https://tiebapic.baidu.com/forum/w%3D960%3Bq%3D80/sign=debe92260734970a47731c29a5f1a0f5/10dfa9ec8a13632714bd983ad78fa0ec08fac763.jpg?tbpicau=2026-12-16-05_28260d735240ee8f4a3a4774952bad58",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D960%3Bq%3D80/sign=debe92260734970a47731c29a5f1a0f5/10dfa9ec8a13632714bd983ad78fa0ec08fac763.jpg?tbpicau=2026-12-16-05_28260d735240ee8f4a3a4774952bad58",
           "width": null,
           "height": null
         }
@@ -1604,17 +1602,17 @@
         "富兰克林娃娃吧",
         "灭霸AI二创带火富兰克林娃娃吧"
       ],
-      "content_hash": "7e551c4517ca681567edc6afeba16039d250d628",
+      "content_hash": "7449a4f12761fe61cc964345e608129e1bcdabaa",
       "image_hash": "7e1fbfe332c3833c",
-      "image_id": "1e669bf90a64e6da",
+      "image_id": "432107bba9deb15f",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
       "image_width": 960,
       "image_height": 1294,
-      "rank_score": 60.3,
+      "rank_score": 53.1,
       "rank_basis": "recency+comments",
       "group_id": "c64c190c1f29",
       "group_size": 1,
@@ -1675,64 +1673,13 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 773,
-      "rank_score": 59.7,
+      "rank_score": 52.6,
       "rank_basis": "recency+comments",
       "group_id": "b42ab13adc7e",
       "group_size": 1,
       "related": [],
       "source_stale": false,
       "trending": []
-    },
-    {
-      "id": "tieba:144c78e931bc2a39",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11238513465",
-      "source_name": "百度贴吧",
-      "community": "deepseek吧",
-      "title": "首个官方下场认领二创形象",
-      "summary": "千问这下真领先友商了",
-      "post_url": "https://tieba.baidu.com/p/11238513465",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=8f209cc3e951f3dec3b2b96ca4eef0ec/2af514004a90f60361bbc84e7f12b31bb051ed2d.jpg?tbpicau=2026-12-01-05_6c3cc095454e67e9ef57e232456a6769",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=8a1413374af3d7ca0cf63d74c224cf34/2af514004a90f60361bbc84e7f12b31bb051ed2d.jpg?tbpicau=2026-12-01-05_301fa80898eb189b3bed4e746ce0aee9",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=8f209cc3e951f3dec3b2b96ca4eef0ec/2af514004a90f60361bbc84e7f12b31bb051ed2d.jpg?tbpicau=2026-12-01-05_6c3cc095454e67e9ef57e232456a6769",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=8a1413374af3d7ca0cf63d74c224cf34/2af514004a90f60361bbc84e7f12b31bb051ed2d.jpg?tbpicau=2026-12-01-05_301fa80898eb189b3bed4e746ce0aee9",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-28T14:54:17Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 58,
-      "tags": [
-        "贴吧",
-        "千问认领二创拟人形象",
-        "deepseek吧"
-      ],
-      "content_hash": "f082438f550703adb43d0c9f5daf8bb6c153d02b",
-      "image_hash": "891b532650c28ad4",
-      "image_id": "e9bf440ac915f2d3",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-29T05:01:10Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 885,
-      "rank_score": 59.6,
-      "rank_basis": "recency+comments+trend",
-      "group_id": "ae26ad3b01df",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": [
-        "deepseek"
-      ]
     },
     {
       "id": "tieba:77994efc0b74a311",
@@ -1745,12 +1692,12 @@
       "title": "美丽的冬季新娘",
       "summary": "冬日暖阳下，悠闲自得的美丽新娘！",
       "post_url": "https://tieba.baidu.com/p/11240574182",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=3e80ed38e78b87d65042ab1737092860/4f4a20a4462309f71dcef21b340e0cf3d7cad612.jpg?tbpicau=2026-12-06-05_336a7a8c9a82061e18f609034e955d36",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7540bb39fca1cd1105b670228929b9c1/4f4a20a4462309f71dcef21b340e0cf3d7cad612.jpg?tbpicau=2026-12-06-05_b9a4e8182d376e9392caa17e7af65299",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=3e80ed38e78b87d65042ab1737092860/4f4a20a4462309f71dcef21b340e0cf3d7cad612.jpg?tbpicau=2026-12-07-05_19b1b48835b72e1730c3813ef64b0e14",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7540bb39fca1cd1105b670228929b9c1/4f4a20a4462309f71dcef21b340e0cf3d7cad612.jpg?tbpicau=2026-12-07-05_7ded433032822454d865547a7dbaccd2",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=3e80ed38e78b87d65042ab1737092860/4f4a20a4462309f71dcef21b340e0cf3d7cad612.jpg?tbpicau=2026-12-06-05_336a7a8c9a82061e18f609034e955d36",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7540bb39fca1cd1105b670228929b9c1/4f4a20a4462309f71dcef21b340e0cf3d7cad612.jpg?tbpicau=2026-12-06-05_b9a4e8182d376e9392caa17e7af65299",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=3e80ed38e78b87d65042ab1737092860/4f4a20a4462309f71dcef21b340e0cf3d7cad612.jpg?tbpicau=2026-12-07-05_19b1b48835b72e1730c3813ef64b0e14",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7540bb39fca1cd1105b670228929b9c1/4f4a20a4462309f71dcef21b340e0cf3d7cad612.jpg?tbpicau=2026-12-07-05_7ded433032822454d865547a7dbaccd2",
           "width": null,
           "height": null
         }
@@ -1765,19 +1712,19 @@
         "灭霸你想要的娃娃有回音了",
         "富兰克林娃娃吧"
       ],
-      "content_hash": "0869643e2feb477db0649656aab25fc7a3a79735",
-      "image_hash": "811a7d4fcb9c96bf",
-      "image_id": "cfd934d9f6a5d5fb",
+      "content_hash": "526b90cd90858bba02ba904b02bc14dfb1aca13d",
+      "image_hash": null,
+      "image_id": "ef23d291f0b982fa",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-12-03T19:13:34Z",
+      "image_checked_at": "2026-12-05T00:30:08Z",
       "image_error": null,
-      "image_width": 580,
-      "image_height": 773,
-      "rank_score": 59.4,
+      "image_width": null,
+      "image_height": null,
+      "rank_score": 52.3,
       "rank_basis": "recency+comments",
-      "group_id": "7bccc7d3dc55",
+      "group_id": "ef23d291f0b9",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -1836,7 +1783,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 435,
-      "rank_score": 59.0,
+      "rank_score": 51.9,
       "rank_basis": "recency+comments",
       "group_id": "22f06252fdb8",
       "group_size": 1,
@@ -1891,7 +1838,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 326,
-      "rank_score": 58.3,
+      "rank_score": 51.2,
       "rank_basis": "recency+comments",
       "group_id": "ac9522065d8c",
       "group_size": 1,
@@ -1952,65 +1899,14 @@
       "image_error": null,
       "image_width": 579,
       "image_height": 226,
-      "rank_score": 57.5,
+      "rank_score": 50.3,
       "rank_basis": "recency+comments+trend",
       "group_id": "95835e30571c",
       "group_size": 1,
       "related": [],
       "source_stale": false,
       "trending": [
-        "deepseek"
-      ]
-    },
-    {
-      "id": "tieba:d892a3192986b79b",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11163653497",
-      "source_name": "百度贴吧",
-      "community": "deepseek吧",
-      "title": "千问的B站官号转发了AI娘二创视频",
-      "summary": "这算是第一个被官方盖章的二创拟人吧。大肥鱼辛辛苦苦拍了那么多短剧，结果被千小姐摘桃子了，意难平",
-      "post_url": "https://tieba.baidu.com/p/11163653497",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=98b813ad4c7b02080cc93fe952d8f25f/6b63f6246b600c3371fae5c05c4c510fd9f9a133.jpg?tbpicau=2026-12-03-05_545507391584c133892d84bbe760f629",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=228189ace2c27d1ea52639c62beedc53/6b63f6246b600c3371fae5c05c4c510fd9f9a133.jpg?tbpicau=2026-12-03-05_0dda38a4f844378cde2c3ee1d0a582c9",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=98b813ad4c7b02080cc93fe952d8f25f/6b63f6246b600c3371fae5c05c4c510fd9f9a133.jpg?tbpicau=2026-12-03-05_545507391584c133892d84bbe760f629",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=228189ace2c27d1ea52639c62beedc53/6b63f6246b600c3371fae5c05c4c510fd9f9a133.jpg?tbpicau=2026-12-03-05_0dda38a4f844378cde2c3ee1d0a582c9",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-28T14:54:17Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 42,
-      "tags": [
-        "贴吧",
-        "千问认领二创拟人形象",
-        "deepseek吧"
-      ],
-      "content_hash": "02b888542f7761fda1158cde39c0dbb18e91e875",
-      "image_hash": "7d3cfae0349a9a64",
-      "image_id": "5974139246586f7b",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-30T18:02:17Z",
-      "image_error": null,
-      "image_width": 579,
-      "image_height": 297,
-      "rank_score": 57.1,
-      "rank_basis": "recency+comments+trend",
-      "group_id": "78bad44572e9",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": [
-        "deepseek"
+        "要求"
       ]
     },
     {
@@ -2066,7 +1962,7 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 1160,
-      "rank_score": 55.5,
+      "rank_score": 48.3,
       "rank_basis": "recency+comments",
       "group_id": "dd92693fc897",
       "group_size": 2,
@@ -2135,70 +2031,13 @@
       "image_error": null,
       "image_width": 580,
       "image_height": 1353,
-      "rank_score": 55.3,
+      "rank_score": 48.2,
       "rank_basis": "recency+comments",
       "group_id": "43c5747a24d7",
       "group_size": 1,
       "related": [],
       "source_stale": false,
       "trending": []
-    },
-    {
-      "id": "tieba:997c4cbbfa58df76",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11229548590",
-      "source_name": "百度贴吧",
-      "community": "反deepseek吧",
-      "title": "千问：已回归豪门，不在中转站和你们玩了",
-      "summary": "",
-      "post_url": "https://tieba.baidu.com/p/11229548590",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c68af32a0f540923aa696376a258d1dc/cd11728b4710b91283c7fbf785fdfc03924522b0.jpg?tbpicau=2026-12-03-05_afecb70ac24d6fbc12b7321412c4786a",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=92c2ef132659252da3171f0604a07206/cd11728b4710b91283c7fbf785fdfc03924522b0.jpg?tbpicau=2026-12-03-05_a76da59497dfb324753227c4fc8b97c0",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c68af32a0f540923aa696376a258d1dc/cd11728b4710b91283c7fbf785fdfc03924522b0.jpg?tbpicau=2026-12-03-05_afecb70ac24d6fbc12b7321412c4786a",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=92c2ef132659252da3171f0604a07206/cd11728b4710b91283c7fbf785fdfc03924522b0.jpg?tbpicau=2026-12-03-05_a76da59497dfb324753227c4fc8b97c0",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=38084106fe0e7bec23da03e91f2eb9fa/564e9258d109b3de9d8bb1618abf6c81800a4c86.jpg?tbpicau=2026-12-03-05_a491a6d5d94a5ecb216c6348291564fa",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=63d9973ad78fa0ec7fc7660f16ac28d3/564e9258d109b3de9d8bb1618abf6c81800a4c86.jpg?tbpicau=2026-12-03-05_58f830110a47909702f5d4c5b4cd8f2c",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-28T14:54:17Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 27,
-      "tags": [
-        "贴吧",
-        "千问认领二创拟人形象",
-        "反deepseek吧"
-      ],
-      "content_hash": "a6a0ca1d0278ca0680e436dc1281e3674ef4ad20",
-      "image_hash": "71e38e8e0c303446",
-      "image_id": "e93ad83776ab9d4e",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-30T18:02:17Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 1288,
-      "rank_score": 53.8,
-      "rank_basis": "recency+comments+trend",
-      "group_id": "182001cea043",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": [
-        "deepseek"
-      ]
     },
     {
       "id": "tieba:3861a9e6f4ebdb0a",
@@ -2247,235 +2086,9 @@
       "image_error": null,
       "image_width": null,
       "image_height": null,
-      "rank_score": 52.6,
+      "rank_score": 45.4,
       "rank_basis": "recency+comments",
       "group_id": "0648c2adf2d3",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:3242cec3a0ac3c13",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "6329387686",
-      "source_name": "百度贴吧",
-      "community": "富兰克林娃娃吧",
-      "title": "最近新植的头发来展示下，之前的贴莫名被删了，吧里有些冷清哈，",
-      "summary": "最近新植的头发来展示下，之前的贴莫名被删了，吧里有些冷清哈，昔日的小伙伴们都来露露脸吧",
-      "post_url": "https://tieba.baidu.com/p/6329387686",
-      "image_url": "https://imgsa.baidu.com/forum/w%3D580/sign=3da2c05d9216fdfad86cc6e6848e8cea/fd1f4134970a304ebf529b8cdec8a786c9175c57.jpg",
-      "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/fd1f4134970a304ebf529b8cdec8a786c9175c57.jpg",
-      "images": [
-        {
-          "url": "https://imgsa.baidu.com/forum/w%3D580/sign=3da2c05d9216fdfad86cc6e6848e8cea/fd1f4134970a304ebf529b8cdec8a786c9175c57.jpg",
-          "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/fd1f4134970a304ebf529b8cdec8a786c9175c57.jpg",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://imgsa.baidu.com/forum/w%3D580/sign=4a21f6aba464034f0fcdc20e9fc27980/28381f30e924b899a8db414e61061d950b7bf6e4.jpg",
-          "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/28381f30e924b899a8db414e61061d950b7bf6e4.jpg",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://imgsa.baidu.com/forum/w%3D580/sign=c5b6c7c66a380cd7e61ea2e59145ad14/ce1b9d16fdfaaf518616b9c9835494eef11f7aca.jpg",
-          "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/ce1b9d16fdfaaf518616b9c9835494eef11f7aca.jpg",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-29T14:53:47Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 13,
-      "tags": [
-        "贴吧",
-        "灭霸你想要的娃娃有回音了",
-        "富兰克林娃娃吧"
-      ],
-      "content_hash": "ddc021724dea608fb5eda96c5698efa6bbd9bc1e",
-      "image_hash": "c9ccccccccccccd8",
-      "image_id": "5de805733fedbfff",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-29T14:53:47Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 580,
-      "rank_score": 50.6,
-      "rank_basis": "recency+comments",
-      "group_id": "7730d157a734",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:1b5ab271bc66ae43",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11231388035",
-      "source_name": "百度贴吧",
-      "community": "有男不玩ml吧",
-      "title": "ai拟人相关，千问把z圣的形象当官方用了",
-      "summary": "怪不得大肥鱼那边也在造势，原来是准备也像千问一样操作吗",
-      "post_url": "https://tieba.baidu.com/p/11231388035",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=a7f8ef9b4af431adbcd243317b36ac0f/3a292df5e0fe9925a97e635972a85edf8db1714c.jpg?tbpicau=2026-12-03-05_20283eea6d7aa03ef6641c50925d56f1",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7b4922ac4c7b02080cc93de352e283ee/3a292df5e0fe9925a97e635972a85edf8db1714c.jpg?tbpicau=2026-12-03-05_bbc7fed95d3f598f80d002760605ba2e",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=a7f8ef9b4af431adbcd243317b36ac0f/3a292df5e0fe9925a97e635972a85edf8db1714c.jpg?tbpicau=2026-12-03-05_20283eea6d7aa03ef6641c50925d56f1",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7b4922ac4c7b02080cc93de352e283ee/3a292df5e0fe9925a97e635972a85edf8db1714c.jpg?tbpicau=2026-12-03-05_bbc7fed95d3f598f80d002760605ba2e",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=b30b920d1f82b2b7a79f39cc01adcb0a/8c5494eef01f3a293fbadfc7df25bc315c607c4c.jpg?tbpicau=2026-12-03-05_8b7ef8fec104a41f61e785a8da1162f9",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=aad696380a086e066aa83d4932330ac9/8c5494eef01f3a293fbadfc7df25bc315c607c4c.jpg?tbpicau=2026-12-03-05_a61ab7900dd5f4fa80782981a3ccfe8b",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-28T14:54:17Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 76,
-      "tags": [
-        "贴吧",
-        "千问认领二创拟人形象",
-        "有男不玩ml吧"
-      ],
-      "content_hash": "aadbd527416b69a68c97863b7e65377f63286273",
-      "image_hash": "b21049e4e41649f9",
-      "image_id": "9afb6075712ec237",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-30T18:02:17Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 1288,
-      "rank_score": 49.7,
-      "rank_basis": "recency+comments",
-      "group_id": "df746c8282e5",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:1c785cfca0f6a683",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "6338448972",
-      "source_name": "百度贴吧",
-      "community": "富兰克林娃娃吧",
-      "title": "【小白提问】",
-      "summary": "请问各位，这个tonner和富兰克林娃娃是一个厂出的吗？都是写实风格的呢 tonner的身高多少呢？",
-      "post_url": "https://tieba.baidu.com/p/6338448972",
-      "image_url": "https://imgsa.baidu.com/forum/w%3D580/sign=69a7c0587d8b4710ce2ffdc4f3cec3b2/d143ad4bd11373f0510457e6ab0f4bfbfbed048b.jpg",
-      "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/d143ad4bd11373f0510457e6ab0f4bfbfbed048b.jpg",
-      "images": [
-        {
-          "url": "https://imgsa.baidu.com/forum/w%3D580/sign=69a7c0587d8b4710ce2ffdc4f3cec3b2/d143ad4bd11373f0510457e6ab0f4bfbfbed048b.jpg",
-          "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/d143ad4bd11373f0510457e6ab0f4bfbfbed048b.jpg",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-29T14:53:47Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 11,
-      "tags": [
-        "贴吧",
-        "灭霸你想要的娃娃有回音了",
-        "富兰克林娃娃吧"
-      ],
-      "content_hash": "50dd003c7cbb8befd674bce95e254ae542790b61",
-      "image_hash": "bc9eb363c2c36143",
-      "image_id": "01ccaeb26aad2316",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-29T14:53:47Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 580,
-      "rank_score": 49.4,
-      "rank_basis": "recency+comments",
-      "group_id": "fd66ac00707d",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:17d1b848d6c92db1",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11232285212",
-      "source_name": "百度贴吧",
-      "community": "有男不玩ml吧",
-      "title": "你知道我要说什么",
-      "summary": "",
-      "post_url": "https://tieba.baidu.com/p/11232285212",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c1b3f0b6ca5494ee87220f111df4e0e1/95cad1c8a786c9174d5323308f3d70cf3bc75762.jpg?tbpicau=2026-12-03-05_51e72dc7c17f9386c1bed1205e12805a",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e5a73ff24c46f21fc9345c51c61f1a5d/95cad1c8a786c9174d5323308f3d70cf3bc75762.jpg?tbpicau=2026-12-03-05_d73d200c5ca96cc63754701de0df26cf",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c1b3f0b6ca5494ee87220f111df4e0e1/95cad1c8a786c9174d5323308f3d70cf3bc75762.jpg?tbpicau=2026-12-03-05_51e72dc7c17f9386c1bed1205e12805a",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e5a73ff24c46f21fc9345c51c61f1a5d/95cad1c8a786c9174d5323308f3d70cf3bc75762.jpg?tbpicau=2026-12-03-05_d73d200c5ca96cc63754701de0df26cf",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=9e3cb7e7f28f8c54e3d3c5270a282dee/251f95cad1c8a786f87a3b072109c93d70cf5062.jpg?tbpicau=2026-12-03-05_5766162f83efecca84f2c7ebf2f1ad6c",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=3d9e93f33dcb0a468522893b5b588719/251f95cad1c8a786f87a3b072109c93d70cf5062.jpg?tbpicau=2026-12-03-05_604e09fb7177da06f891d91a162da71c",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=87e2c86dd2eef01f4d1418cdd0ff99e0/d1c8a786c9177f3e54648d0436cf3bc79f3d5662.jpg?tbpicau=2026-12-03-05_a042fb5b44cefbc2d50baeda819b8541",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=48a64e7fb41fbe091c5ec1165b5b7d0e/d1c8a786c9177f3e54648d0436cf3bc79f3d5662.jpg?tbpicau=2026-12-03-05_0a79d12b79d8252a403ea903f3782c93",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-28T14:54:17Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 46,
-      "tags": [
-        "贴吧",
-        "千问认领二创拟人形象",
-        "有男不玩ml吧"
-      ],
-      "content_hash": "b79dc798dd06f9ce4627f4230534eb8699d88c47",
-      "image_hash": "20614ae4a45649f9",
-      "image_id": "6a0f71417a519e25",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-30T18:02:17Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 1252,
-      "rank_score": 45.8,
-      "rank_basis": "recency+comments",
-      "group_id": "dbe6fb3fa74f",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -3166,189 +2779,6 @@
       "trending": []
     },
     {
-      "id": "tieba:4862e084742cfaf1",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11208913416",
-      "source_name": "百度贴吧",
-      "community": "gta6吧",
-      "title": "【6代全载具整理】个人初见遇到的所有新车/前作回归车辆一览",
-      "summary": "推完序章之后，我就开始整理游玩过程中遇到的全部车辆了，按照我游玩顺序中遇到的先后顺序发布，大家可以帮忙辨认一下车辆原型、是否为新模、颜值打分等等内容。等下周我空下来会专门再做一个6代回归载具一览的帖子！",
-      "post_url": "https://tieba.baidu.com/p/11208913416",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=5a40b5e8b103918fd7d13dc2613c264b/d42a2834349b033b62d21ed253ce36d3d539bd64.jpg?tbpicau=2026-11-25-05_2935e75efb5591cd455a13287fe49cf0",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=8f9a855e96160924dc25a019e43c44c7/d42a2834349b033b62d21ed253ce36d3d539bd64.jpg?tbpicau=2026-11-25-05_fc8683d939e11c61097e4d02f2cb11c2",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=5a40b5e8b103918fd7d13dc2613c264b/d42a2834349b033b62d21ed253ce36d3d539bd64.jpg?tbpicau=2026-11-25-05_2935e75efb5591cd455a13287fe49cf0",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=8f9a855e96160924dc25a019e43c44c7/d42a2834349b033b62d21ed253ce36d3d539bd64.jpg?tbpicau=2026-11-25-05_fc8683d939e11c61097e4d02f2cb11c2",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=f25e78fb3f310a55c424defc87444387/4c086e061d950a7b0760accc4cd162d9f2d3c965.jpg?tbpicau=2026-11-25-05_aec71407b7f94ee9f8d6096b11ceefe6",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=99ea06608abf6c81f7372eea8c05c008/4c086e061d950a7b0760accc4cd162d9f2d3c965.jpg?tbpicau=2026-11-25-05_f4e7dc329597b229896993f068a3b686",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=6e5af1af1fee3d6d22c687c373176d41/15ce36d3d539b6000594edbfaf50352ac65cb764.jpg?tbpicau=2026-11-25-05_9b361f18309cc4d853b49d31b43a1c46",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=eb60e2c2a0cd7b89e96c38813f1f339a/15ce36d3d539b6000594edbfaf50352ac65cb764.jpg?tbpicau=2026-11-25-05_4794293219463ba343e0716fe3c01a78",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 739,
-      "tags": [
-        "贴吧",
-        "GTA玩家整活晒打机环境",
-        "gta6吧"
-      ],
-      "content_hash": "ed8fe7b88a6ba52909fe02a6aa81722c961bef15",
-      "image_hash": "3436cefc679fd9d9",
-      "image_id": "6e81e78c922a82d4",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-22T23:06:03Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 326,
-      "rank_score": 45.0,
-      "rank_basis": "recency+comments",
-      "group_id": "f5b881d7289e",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:d384fba665e0d5c3",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11000952604",
-      "source_name": "百度贴吧",
-      "community": "显卡吧",
-      "title": "折腾了好久， 终于弄好了打机环境",
-      "summary": "客厅5090+100寸电视+八爪鱼手柄+陀螺仪飞鼠，负责打游戏 书房mac负责办公写代码 终于可以愉快的打游戏了",
-      "post_url": "https://tieba.baidu.com/p/11000952604",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=e602bd3a0dfbfbeddc59367748f1f78e/9e2f070828381f305589a1acef014c086e06f027.jpg?tbpicau=2026-11-25-05_f4dc33ebd160981214282b372ef5f58d",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=f5f910169b54564ee565e63b83e5edbf/9e2f070828381f305589a1acef014c086e06f027.jpg?tbpicau=2026-11-25-05_6e7b3af3f73cc21fab048f315659dd63",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=e602bd3a0dfbfbeddc59367748f1f78e/9e2f070828381f305589a1acef014c086e06f027.jpg?tbpicau=2026-11-25-05_f4dc33ebd160981214282b372ef5f58d",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=f5f910169b54564ee565e63b83e5edbf/9e2f070828381f305589a1acef014c086e06f027.jpg?tbpicau=2026-11-25-05_6e7b3af3f73cc21fab048f315659dd63",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=39af439ae20f4bfb8cd09e5c334e788f/277f9e2f07082838a49df011fe99a9014c08f127.jpg?tbpicau=2026-11-25-05_2319648ad49b15a6b893c186fd93844c",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=70be50614f23dd542173a56ae132c2e3/277f9e2f07082838a49df011fe99a9014c08f127.jpg?tbpicau=2026-11-25-05_fecf3d68b13da698b441cbd504ff0381",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=68be6ac5c4025aafd3327ec3cbecab8d/a18b87d6277f9e2fbea5310d5930e924b899f327.jpg?tbpicau=2026-11-25-05_5fd55538d7f59790c6e4b1ba8656ac6d",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e77294848d1349547e1eea666675e365/a18b87d6277f9e2fbea5310d5930e924b899f327.jpg?tbpicau=2026-11-25-05_76e5bc9ac7e460e40122fd39c0b766a9",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 330,
-      "tags": [
-        "贴吧",
-        "GTA玩家整活晒打机环境",
-        "显卡吧"
-      ],
-      "content_hash": "0b3d49a2d6319129449121c885bdebee92bc1f45",
-      "image_hash": "380e89999be38703",
-      "image_id": "822a18b0a697c3e6",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-22T23:06:03Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 435,
-      "rank_score": 45.0,
-      "rank_basis": "recency+comments",
-      "group_id": "8e9a20c2e854",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:77e267519421494e",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11210289484",
-      "source_name": "百度贴吧",
-      "community": "steam吧",
-      "title": "GTA6九小时体验报告",
-      "summary": "首发体验主机是PS5pro，零点解锁后终于进了等待了多年的新世界，推主线任务和几个小支线后就开始自由探索了，连续游玩了9个多小时，下面列举说说一些真实感受。 1.游戏画面那相比前作肯定是质的飞跃了，相当于2018年首发主机上的荒野大镖客2在全方面都碾压荒野大镖客1一样，一些纹理图形、光影反射、云层效果、物理表现，在R星这么些年的精雕细琢之下都表现的非常的棒，画质相当细腻，整体风格偏向现实化。但是说句心里话：在高级显卡和D",
-      "post_url": "https://tieba.baidu.com/p/11210289484",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=a78564363dec54e741ec1a1689399bfd/9258d109b3de9c8257e210872a81800a19d84337.jpg?tbpicau=2026-11-25-05_269e61b63464afb2840d9c7c3186300a",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=71b94db7e6ec08fa260011a569d54c50/9258d109b3de9c8257e210872a81800a19d84337.jpg?tbpicau=2026-11-25-05_a4278e0cf12a530411d61c16906421bd",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=a78564363dec54e741ec1a1689399bfd/9258d109b3de9c8257e210872a81800a19d84337.jpg?tbpicau=2026-11-25-05_269e61b63464afb2840d9c7c3186300a",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=71b94db7e6ec08fa260011a569d54c50/9258d109b3de9c8257e210872a81800a19d84337.jpg?tbpicau=2026-11-25-05_a4278e0cf12a530411d61c16906421bd",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=3fb4a7d412e736d158138c00ab514ffc/d109b3de9c82d1584b05b0b9c60a19d8bc3e4237.jpg?tbpicau=2026-11-25-05_aa8a760980045560eb6049056358b7c4",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=16357cd44efa513d51aa6edc0d5624c6/d109b3de9c82d1584b05b0b9c60a19d8bc3e4237.jpg?tbpicau=2026-11-25-05_617a74be7b4f8dfc43ab0b0f82afaf9b",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=8553e539673fb80e0cd161df06d02ffb/dd54564e9258d109376440ba9758ccbf6c814d37.jpg?tbpicau=2026-11-25-05_bc3afa3f86635095792afba837a655d9",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e79dbee8b103918fd7d13fc8610657aa/dd54564e9258d109376440ba9758ccbf6c814d37.jpg?tbpicau=2026-11-25-05_c9dd1f58c868a99f044dbea5ad843cac",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 501,
-      "tags": [
-        "贴吧",
-        "GTA玩家整活晒打机环境",
-        "steam吧"
-      ],
-      "content_hash": "18b7294cb3e5445280d1e279f12a1c606376c94c",
-      "image_hash": "7f5f12a6a4a264c5",
-      "image_id": "85480604d7de13bf",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-22T23:06:03Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 326,
-      "rank_score": 45.0,
-      "rank_basis": "recency+comments",
-      "group_id": "ed3d2f75e2ba",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
       "id": "tieba:991742bebcfc072b",
       "content_type": "image",
       "authenticity": "real",
@@ -3508,49 +2938,165 @@
       "trending": []
     },
     {
-      "id": "tieba:58794b65bd2001d4",
+      "id": "tieba:3242cec3a0ac3c13",
       "content_type": "image",
       "authenticity": "real",
       "source": "tieba",
-      "source_id": "11197891062",
+      "source_id": "6329387686",
       "source_name": "百度贴吧",
-      "community": "gta6吧",
-      "title": "夜手搓了一个受够了弹窗广告站，连夜手搓一个GTA6互动地图",
-      "summary": "吧友们好，眼看11月19号《GTA 6》就要正式解锁了！🌴🚗 每次玩开放世界找全收集和彩蛋，最烦那些满屏弹窗广告、强制登录还要下App的攻略网站，躺在沙发上用手机查点位卡得要死。 作为一个强迫症程序员，这周末干脆自己动手用 React 撸了一个【极速纯净版 · 雷奥奈达（Leonida）互动地图 + 手柄秘籍查询器】，纯用爱发电分享给各位开荒的兄弟： 1. 真·零广告、免登录：浏览器打开秒加载，手机和电脑端都能丝滑缩放。2. 底图与区域：目前采用外",
-      "post_url": "https://tieba.baidu.com/p/11197891062",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=4247203a1cafa40f3cc6ced59b65038c/87d6277f9e2f0708198fbd08af24b899a901f234.jpg?tbpicau=2026-12-01-05_12aabcd6c881b779ca71eca0a1733e24",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc06692b0f540923aa69617ca263a034/87d6277f9e2f0708198fbd08af24b899a901f234.jpg?tbpicau=2026-12-01-05_56609dc331180801b831d9bb00ea1c0b",
+      "community": "富兰克林娃娃吧",
+      "title": "最近新植的头发来展示下，之前的贴莫名被删了，吧里有些冷清哈，",
+      "summary": "最近新植的头发来展示下，之前的贴莫名被删了，吧里有些冷清哈，昔日的小伙伴们都来露露脸吧",
+      "post_url": "https://tieba.baidu.com/p/6329387686",
+      "image_url": "https://imgsa.baidu.com/forum/w%3D580/sign=3da2c05d9216fdfad86cc6e6848e8cea/fd1f4134970a304ebf529b8cdec8a786c9175c57.jpg",
+      "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/fd1f4134970a304ebf529b8cdec8a786c9175c57.jpg",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=4247203a1cafa40f3cc6ced59b65038c/87d6277f9e2f0708198fbd08af24b899a901f234.jpg?tbpicau=2026-12-01-05_12aabcd6c881b779ca71eca0a1733e24",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc06692b0f540923aa69617ca263a034/87d6277f9e2f0708198fbd08af24b899a901f234.jpg?tbpicau=2026-12-01-05_56609dc331180801b831d9bb00ea1c0b",
+          "url": "https://imgsa.baidu.com/forum/w%3D580/sign=3da2c05d9216fdfad86cc6e6848e8cea/fd1f4134970a304ebf529b8cdec8a786c9175c57.jpg",
+          "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/fd1f4134970a304ebf529b8cdec8a786c9175c57.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://imgsa.baidu.com/forum/w%3D580/sign=4a21f6aba464034f0fcdc20e9fc27980/28381f30e924b899a8db414e61061d950b7bf6e4.jpg",
+          "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/28381f30e924b899a8db414e61061d950b7bf6e4.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://imgsa.baidu.com/forum/w%3D580/sign=c5b6c7c66a380cd7e61ea2e59145ad14/ce1b9d16fdfaaf518616b9c9835494eef11f7aca.jpg",
+          "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/ce1b9d16fdfaaf518616b9c9835494eef11f7aca.jpg",
           "width": null,
           "height": null
         }
       ],
       "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
+      "collected_at": "2026-11-29T14:53:47Z",
       "time_source": "collection",
       "score": null,
-      "comment_count": 272,
+      "comment_count": 13,
       "tags": [
         "贴吧",
-        "吧友自制GTA6互动地图",
-        "gta6吧"
+        "灭霸你想要的娃娃有回音了",
+        "富兰克林娃娃吧"
       ],
-      "content_hash": "352dddb085b986f4f22a9149fccbaf17b222226f",
-      "image_hash": "8d0f9f9e9d0d1f0d",
-      "image_id": "afdbbe52d80d3dbc",
+      "content_hash": "ddc021724dea608fb5eda96c5698efa6bbd9bc1e",
+      "image_hash": "c9ccccccccccccd8",
+      "image_id": "5de805733fedbfff",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-11-28T23:14:26Z",
+      "image_checked_at": "2026-11-29T14:53:47Z",
       "image_error": null,
       "image_width": 580,
-      "image_height": 363,
-      "rank_score": 43.9,
+      "image_height": 580,
+      "rank_score": 43.5,
       "rank_basis": "recency+comments",
-      "group_id": "141110556c9f",
+      "group_id": "7730d157a734",
+      "group_size": 1,
+      "related": [],
+      "source_stale": false,
+      "trending": []
+    },
+    {
+      "id": "tieba:1b5ab271bc66ae43",
+      "content_type": "image",
+      "authenticity": "real",
+      "source": "tieba",
+      "source_id": "11231388035",
+      "source_name": "百度贴吧",
+      "community": "有男不玩ml吧",
+      "title": "ai拟人相关，千问把z圣的形象当官方用了",
+      "summary": "怪不得大肥鱼那边也在造势，原来是准备也像千问一样操作吗",
+      "post_url": "https://tieba.baidu.com/p/11231388035",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=a7f8ef9b4af431adbcd243317b36ac0f/3a292df5e0fe9925a97e635972a85edf8db1714c.jpg?tbpicau=2026-12-03-05_20283eea6d7aa03ef6641c50925d56f1",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7b4922ac4c7b02080cc93de352e283ee/3a292df5e0fe9925a97e635972a85edf8db1714c.jpg?tbpicau=2026-12-03-05_bbc7fed95d3f598f80d002760605ba2e",
+      "images": [
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=a7f8ef9b4af431adbcd243317b36ac0f/3a292df5e0fe9925a97e635972a85edf8db1714c.jpg?tbpicau=2026-12-03-05_20283eea6d7aa03ef6641c50925d56f1",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7b4922ac4c7b02080cc93de352e283ee/3a292df5e0fe9925a97e635972a85edf8db1714c.jpg?tbpicau=2026-12-03-05_bbc7fed95d3f598f80d002760605ba2e",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=b30b920d1f82b2b7a79f39cc01adcb0a/8c5494eef01f3a293fbadfc7df25bc315c607c4c.jpg?tbpicau=2026-12-03-05_8b7ef8fec104a41f61e785a8da1162f9",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=aad696380a086e066aa83d4932330ac9/8c5494eef01f3a293fbadfc7df25bc315c607c4c.jpg?tbpicau=2026-12-03-05_a61ab7900dd5f4fa80782981a3ccfe8b",
+          "width": null,
+          "height": null
+        }
+      ],
+      "created_at": null,
+      "collected_at": "2026-11-28T14:54:17Z",
+      "time_source": "collection",
+      "score": null,
+      "comment_count": 76,
+      "tags": [
+        "贴吧",
+        "千问认领二创拟人形象",
+        "有男不玩ml吧"
+      ],
+      "content_hash": "aadbd527416b69a68c97863b7e65377f63286273",
+      "image_hash": "b21049e4e41649f9",
+      "image_id": "9afb6075712ec237",
+      "status": "active",
+      "image_status": "ok",
+      "image_http_status": 206,
+      "image_checked_at": "2026-11-30T18:02:17Z",
+      "image_error": null,
+      "image_width": 580,
+      "image_height": 1288,
+      "rank_score": 42.5,
+      "rank_basis": "recency+comments",
+      "group_id": "df746c8282e5",
+      "group_size": 1,
+      "related": [],
+      "source_stale": false,
+      "trending": []
+    },
+    {
+      "id": "tieba:1c785cfca0f6a683",
+      "content_type": "image",
+      "authenticity": "real",
+      "source": "tieba",
+      "source_id": "6338448972",
+      "source_name": "百度贴吧",
+      "community": "富兰克林娃娃吧",
+      "title": "【小白提问】",
+      "summary": "请问各位，这个tonner和富兰克林娃娃是一个厂出的吗？都是写实风格的呢 tonner的身高多少呢？",
+      "post_url": "https://tieba.baidu.com/p/6338448972",
+      "image_url": "https://imgsa.baidu.com/forum/w%3D580/sign=69a7c0587d8b4710ce2ffdc4f3cec3b2/d143ad4bd11373f0510457e6ab0f4bfbfbed048b.jpg",
+      "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/d143ad4bd11373f0510457e6ab0f4bfbfbed048b.jpg",
+      "images": [
+        {
+          "url": "https://imgsa.baidu.com/forum/w%3D580/sign=69a7c0587d8b4710ce2ffdc4f3cec3b2/d143ad4bd11373f0510457e6ab0f4bfbfbed048b.jpg",
+          "thumbnail_url": "https://imgsa.baidu.com/forum/abpic/item/d143ad4bd11373f0510457e6ab0f4bfbfbed048b.jpg",
+          "width": null,
+          "height": null
+        }
+      ],
+      "created_at": null,
+      "collected_at": "2026-11-29T14:53:47Z",
+      "time_source": "collection",
+      "score": null,
+      "comment_count": 11,
+      "tags": [
+        "贴吧",
+        "灭霸你想要的娃娃有回音了",
+        "富兰克林娃娃吧"
+      ],
+      "content_hash": "50dd003c7cbb8befd674bce95e254ae542790b61",
+      "image_hash": "bc9eb363c2c36143",
+      "image_id": "01ccaeb26aad2316",
+      "status": "active",
+      "image_status": "ok",
+      "image_http_status": 206,
+      "image_checked_at": "2026-11-29T14:53:47Z",
+      "image_error": null,
+      "image_width": 580,
+      "image_height": 580,
+      "rank_score": 42.3,
+      "rank_basis": "recency+comments",
+      "group_id": "fd66ac00707d",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -3716,55 +3262,6 @@
       "trending": []
     },
     {
-      "id": "tieba:adbc77b04ea22a88",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11232436389",
-      "source_name": "百度贴吧",
-      "community": "星穹铁道内鬼吧",
-      "title": "千问已认领其美少女形象。",
-      "summary": "希望把模型做好点吧，现在国模就ds能用",
-      "post_url": "https://tieba.baidu.com/p/11232436389",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=89db4a1d04a7d933bfa8e47b9d4ad194/367adab44aed2e730dbcf625c101a18b87d6fa66.jpg?tbpicau=2026-12-03-05_c0499e4524d18e2e2f11703a13a3d526",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc4168cca6fe9925cb0c6b5204932fe2/367adab44aed2e730dbcf625c101a18b87d6fa66.jpg?tbpicau=2026-12-03-05_228bfe0f781c895616e280b282bf88d9",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=89db4a1d04a7d933bfa8e47b9d4ad194/367adab44aed2e730dbcf625c101a18b87d6fa66.jpg?tbpicau=2026-12-03-05_c0499e4524d18e2e2f11703a13a3d526",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc4168cca6fe9925cb0c6b5204932fe2/367adab44aed2e730dbcf625c101a18b87d6fa66.jpg?tbpicau=2026-12-03-05_228bfe0f781c895616e280b282bf88d9",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-28T14:54:17Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 24,
-      "tags": [
-        "贴吧",
-        "千问认领二创拟人形象",
-        "星穹铁道内鬼吧"
-      ],
-      "content_hash": "92aa0cd57045fb4aa641824cd21d03a433df0845",
-      "image_hash": "d4985d40c2c6c2c0",
-      "image_id": "fc0d4e777fe5306c",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-30T18:02:17Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 1311,
-      "rank_score": 40.9,
-      "rank_basis": "recency+comments",
-      "group_id": "848d03e1f399",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
       "id": "tieba:dab8b966f0343dd5",
       "content_type": "image",
       "authenticity": "real",
@@ -3871,6 +3368,55 @@
       "trending": []
     },
     {
+      "id": "tieba:144c78e931bc2a39",
+      "content_type": "image",
+      "authenticity": "real",
+      "source": "tieba",
+      "source_id": "11238513465",
+      "source_name": "百度贴吧",
+      "community": "deepseek吧",
+      "title": "首个官方下场认领二创形象",
+      "summary": "千问这下真领先友商了",
+      "post_url": "https://tieba.baidu.com/p/11238513465",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=8f209cc3e951f3dec3b2b96ca4eef0ec/2af514004a90f60361bbc84e7f12b31bb051ed2d.jpg?tbpicau=2026-12-01-05_6c3cc095454e67e9ef57e232456a6769",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=8a1413374af3d7ca0cf63d74c224cf34/2af514004a90f60361bbc84e7f12b31bb051ed2d.jpg?tbpicau=2026-12-01-05_301fa80898eb189b3bed4e746ce0aee9",
+      "images": [
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=8f209cc3e951f3dec3b2b96ca4eef0ec/2af514004a90f60361bbc84e7f12b31bb051ed2d.jpg?tbpicau=2026-12-01-05_6c3cc095454e67e9ef57e232456a6769",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=8a1413374af3d7ca0cf63d74c224cf34/2af514004a90f60361bbc84e7f12b31bb051ed2d.jpg?tbpicau=2026-12-01-05_301fa80898eb189b3bed4e746ce0aee9",
+          "width": null,
+          "height": null
+        }
+      ],
+      "created_at": null,
+      "collected_at": "2026-11-28T14:54:17Z",
+      "time_source": "collection",
+      "score": null,
+      "comment_count": 58,
+      "tags": [
+        "贴吧",
+        "千问认领二创拟人形象",
+        "deepseek吧"
+      ],
+      "content_hash": "f082438f550703adb43d0c9f5daf8bb6c153d02b",
+      "image_hash": "891b532650c28ad4",
+      "image_id": "e9bf440ac915f2d3",
+      "status": "active",
+      "image_status": "ok",
+      "image_http_status": 206,
+      "image_checked_at": "2026-11-29T05:01:10Z",
+      "image_error": null,
+      "image_width": 580,
+      "image_height": 885,
+      "rank_score": 40.4,
+      "rank_basis": "recency+comments",
+      "group_id": "ae26ad3b01df",
+      "group_size": 1,
+      "related": [],
+      "source_stale": false,
+      "trending": []
+    },
+    {
       "id": "tieba:20366d7c3c22cc17",
       "content_type": "image",
       "authenticity": "real",
@@ -3917,56 +3463,6 @@
       "group_size": 1,
       "related": [],
       "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:3630be5e0a80f7dc",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11211040452",
-      "source_name": "百度贴吧",
-      "community": "gta6吧",
-      "title": "洛圣都三男算龟吗",
-      "summary": "都说gta6男主龟的不得了，喷龟还用5代喷，是最难绷的，当年阿曼达被骂各种彪子，你老麦不照样戴好绿帽子捏鼻子回家相亲相爱，给女儿老婆当atm机奴（搁现在又要骂太女/权/大母主了剧本），当然他们这对夫妻半斤对八两，也是很般配了，成了别样的洗尽铅华白头偕老的扭曲版纯爱…… 而你崔佛睡遍男男女女，送别大龄熟女派翠莎回家，路上跟个纯情大男孩一样哭成屁精，跟个纯情大男孩一样哭成屁精，在女人面前弱势可不就🐢🐢🐢一坨 我们的",
-      "post_url": "https://tieba.baidu.com/p/11211040452",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=24f53a8c0ced2e73fce98624b700a16d/3d6d55fbb2fb43167fadaf7266a4462309f7d30c.jpg?tbpicau=2026-11-24-05_a8519fd7f79ad5436aa42b4f005fe709",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7586290536cf3bc7e800cfeee13bcb9c/3d6d55fbb2fb43167fadaf7266a4462309f7d30c.jpg?tbpicau=2026-11-24-05_07c7eef506ae95a90ac4ef1085f20f49",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=24f53a8c0ced2e73fce98624b700a16d/3d6d55fbb2fb43167fadaf7266a4462309f7d30c.jpg?tbpicau=2026-11-24-05_a8519fd7f79ad5436aa42b4f005fe709",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7586290536cf3bc7e800cfeee13bcb9c/3d6d55fbb2fb43167fadaf7266a4462309f7d30c.jpg?tbpicau=2026-11-24-05_07c7eef506ae95a90ac4ef1085f20f49",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 171,
-      "tags": [
-        "贴吧",
-        "GTA6男主被吐槽太窝囊",
-        "gta6吧"
-      ],
-      "content_hash": "3fc28ece80ca0c03a3b857274ea8d688e4206df6",
-      "image_hash": "32b8daf3b380b0b0",
-      "image_id": "a49d9a947af11143",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-21T22:41:00Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 326,
-      "rank_score": 40.2,
-      "rank_basis": "recency+comments",
-      "group_id": "dc820d281857",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "image_fallback": null,
       "trending": []
     },
     {
@@ -4087,6 +3583,67 @@
       "trending": []
     },
     {
+      "id": "tieba:17d1b848d6c92db1",
+      "content_type": "image",
+      "authenticity": "real",
+      "source": "tieba",
+      "source_id": "11232285212",
+      "source_name": "百度贴吧",
+      "community": "有男不玩ml吧",
+      "title": "你知道我要说什么",
+      "summary": "",
+      "post_url": "https://tieba.baidu.com/p/11232285212",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c1b3f0b6ca5494ee87220f111df4e0e1/95cad1c8a786c9174d5323308f3d70cf3bc75762.jpg?tbpicau=2026-12-03-05_51e72dc7c17f9386c1bed1205e12805a",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e5a73ff24c46f21fc9345c51c61f1a5d/95cad1c8a786c9174d5323308f3d70cf3bc75762.jpg?tbpicau=2026-12-03-05_d73d200c5ca96cc63754701de0df26cf",
+      "images": [
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c1b3f0b6ca5494ee87220f111df4e0e1/95cad1c8a786c9174d5323308f3d70cf3bc75762.jpg?tbpicau=2026-12-03-05_51e72dc7c17f9386c1bed1205e12805a",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e5a73ff24c46f21fc9345c51c61f1a5d/95cad1c8a786c9174d5323308f3d70cf3bc75762.jpg?tbpicau=2026-12-03-05_d73d200c5ca96cc63754701de0df26cf",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=9e3cb7e7f28f8c54e3d3c5270a282dee/251f95cad1c8a786f87a3b072109c93d70cf5062.jpg?tbpicau=2026-12-03-05_5766162f83efecca84f2c7ebf2f1ad6c",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=3d9e93f33dcb0a468522893b5b588719/251f95cad1c8a786f87a3b072109c93d70cf5062.jpg?tbpicau=2026-12-03-05_604e09fb7177da06f891d91a162da71c",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=87e2c86dd2eef01f4d1418cdd0ff99e0/d1c8a786c9177f3e54648d0436cf3bc79f3d5662.jpg?tbpicau=2026-12-03-05_a042fb5b44cefbc2d50baeda819b8541",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=48a64e7fb41fbe091c5ec1165b5b7d0e/d1c8a786c9177f3e54648d0436cf3bc79f3d5662.jpg?tbpicau=2026-12-03-05_0a79d12b79d8252a403ea903f3782c93",
+          "width": null,
+          "height": null
+        }
+      ],
+      "created_at": null,
+      "collected_at": "2026-11-28T14:54:17Z",
+      "time_source": "collection",
+      "score": null,
+      "comment_count": 46,
+      "tags": [
+        "贴吧",
+        "千问认领二创拟人形象",
+        "有男不玩ml吧"
+      ],
+      "content_hash": "b79dc798dd06f9ce4627f4230534eb8699d88c47",
+      "image_hash": "20614ae4a45649f9",
+      "image_id": "6a0f71417a519e25",
+      "status": "active",
+      "image_status": "ok",
+      "image_http_status": 206,
+      "image_checked_at": "2026-11-30T18:02:17Z",
+      "image_error": null,
+      "image_width": 580,
+      "image_height": 1252,
+      "rank_score": 38.7,
+      "rank_basis": "recency+comments",
+      "group_id": "dbe6fb3fa74f",
+      "group_size": 1,
+      "related": [],
+      "source_stale": false,
+      "trending": []
+    },
+    {
       "id": "tieba:b2b5355de42b4bd2",
       "content_type": "image",
       "authenticity": "real",
@@ -4191,6 +3748,55 @@
       "rank_score": 38.3,
       "rank_basis": "recency+comments",
       "group_id": "fe7ff568e230",
+      "group_size": 1,
+      "related": [],
+      "source_stale": false,
+      "trending": []
+    },
+    {
+      "id": "tieba:d892a3192986b79b",
+      "content_type": "image",
+      "authenticity": "real",
+      "source": "tieba",
+      "source_id": "11163653497",
+      "source_name": "百度贴吧",
+      "community": "deepseek吧",
+      "title": "千问的B站官号转发了AI娘二创视频",
+      "summary": "这算是第一个被官方盖章的二创拟人吧。大肥鱼辛辛苦苦拍了那么多短剧，结果被千小姐摘桃子了，意难平",
+      "post_url": "https://tieba.baidu.com/p/11163653497",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=98b813ad4c7b02080cc93fe952d8f25f/6b63f6246b600c3371fae5c05c4c510fd9f9a133.jpg?tbpicau=2026-12-03-05_545507391584c133892d84bbe760f629",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=228189ace2c27d1ea52639c62beedc53/6b63f6246b600c3371fae5c05c4c510fd9f9a133.jpg?tbpicau=2026-12-03-05_0dda38a4f844378cde2c3ee1d0a582c9",
+      "images": [
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=98b813ad4c7b02080cc93fe952d8f25f/6b63f6246b600c3371fae5c05c4c510fd9f9a133.jpg?tbpicau=2026-12-03-05_545507391584c133892d84bbe760f629",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=228189ace2c27d1ea52639c62beedc53/6b63f6246b600c3371fae5c05c4c510fd9f9a133.jpg?tbpicau=2026-12-03-05_0dda38a4f844378cde2c3ee1d0a582c9",
+          "width": null,
+          "height": null
+        }
+      ],
+      "created_at": null,
+      "collected_at": "2026-11-28T14:54:17Z",
+      "time_source": "collection",
+      "score": null,
+      "comment_count": 42,
+      "tags": [
+        "贴吧",
+        "千问认领二创拟人形象",
+        "deepseek吧"
+      ],
+      "content_hash": "02b888542f7761fda1158cde39c0dbb18e91e875",
+      "image_hash": "7d3cfae0349a9a64",
+      "image_id": "5974139246586f7b",
+      "status": "active",
+      "image_status": "ok",
+      "image_http_status": 206,
+      "image_checked_at": "2026-11-30T18:02:17Z",
+      "image_error": null,
+      "image_width": 579,
+      "image_height": 297,
+      "rank_score": 38.0,
+      "rank_basis": "recency+comments",
+      "group_id": "78bad44572e9",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -4338,67 +3944,6 @@
       "rank_score": 37.0,
       "rank_basis": "recency+comments",
       "group_id": "7a10f8ddcbf7",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:328420d33939a8aa",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11195831625",
-      "source_name": "百度贴吧",
-      "community": "gta6吧",
-      "title": "GTA6还有五天就能玩了 各位打机环境准备的怎么样了？",
-      "summary": "我先晒一下我自己的备战GTA6打机小屋🛖",
-      "post_url": "https://tieba.baidu.com/p/11195831625",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=ba1e4c3f73fae6cd0cb4ab693fb30f9e/a9773912b31bb051d52c1e20707adab44aede0aa.jpg?tbpicau=2026-11-25-05_776fa54cf38e44939d229b63690abe1b",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=82646be6f28f8c54e3d3c72d0a125cc8/a9773912b31bb051d52c1e20707adab44aede0aa.jpg?tbpicau=2026-11-25-05_842e724bc3535073be953e0b5d787a02",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=ba1e4c3f73fae6cd0cb4ab693fb30f9e/a9773912b31bb051d52c1e20707adab44aede0aa.jpg?tbpicau=2026-11-25-05_776fa54cf38e44939d229b63690abe1b",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=82646be6f28f8c54e3d3c72d0a125cc8/a9773912b31bb051d52c1e20707adab44aede0aa.jpg?tbpicau=2026-11-25-05_842e724bc3535073be953e0b5d787a02",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=3b11da9f9f33c895a67e9873e1137397/dab44aed2e738bd487291f39e78b87d6277ff9aa.jpg?tbpicau=2026-11-25-05_232be1c1287a39d1c3462cc5a0771435",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=19c078c6df25bc312b5d039a6ee4fc8c/dab44aed2e738bd487291f39e78b87d6277ff9aa.jpg?tbpicau=2026-11-25-05_4222800e13c05b37f163c7eca23ea30b",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=1eee2ec51466d0167e199e20a72bd498/1e178a82b9014a90d136ebb5ef773912b31beeaa.jpg?tbpicau=2026-11-25-05_d5d307ef9051ecb49d2e5f99c54499f1",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=b7daeefee1efce1bea2bcac89f6a82e3/1e178a82b9014a90d136ebb5ef773912b31beeaa.jpg?tbpicau=2026-11-25-05_c459ab59e0da97d0d86ccfa054350da7",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 112,
-      "tags": [
-        "贴吧",
-        "GTA玩家整活晒打机环境",
-        "gta6吧"
-      ],
-      "content_hash": "32a6b899e47900369d82574727d4f9d09e03ab2a",
-      "image_hash": "613970e0fe0c06c7",
-      "image_id": "f1a57990e436d20c",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-22T23:06:03Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 497,
-      "rank_score": 37.0,
-      "rank_basis": "recency+comments",
-      "group_id": "42b1bbdc43fa",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -4571,61 +4116,55 @@
       "trending": []
     },
     {
-      "id": "tieba:40441a48da0d660d",
+      "id": "tieba:997c4cbbfa58df76",
       "content_type": "image",
       "authenticity": "real",
       "source": "tieba",
-      "source_id": "10973254139",
+      "source_id": "11229548590",
       "source_name": "百度贴吧",
-      "community": "图拉丁吧",
-      "title": "评价一下我的打机环境，再晒晒大家的",
+      "community": "反deepseek吧",
+      "title": "千问：已回归豪门，不在中转站和你们玩了",
       "summary": "",
-      "post_url": "https://tieba.baidu.com/p/10973254139",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=2f152ebbca5494ee87220f111df4e0e1/95cad1c8a786c917a3f5fd3d8f3d70cf3ac757c4.jpg?tbpicau=2026-11-25-05_4c3c250fbb6ec23813d1f87ef74c4f7a",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=0b01e1ff4c46f21fc9345c51c61f1a5d/95cad1c8a786c917a3f5fd3d8f3d70cf3ac757c4.jpg?tbpicau=2026-11-25-05_305675fc50552bbc9895a477c41dd7c8",
+      "post_url": "https://tieba.baidu.com/p/11229548590",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c68af32a0f540923aa696376a258d1dc/cd11728b4710b91283c7fbf785fdfc03924522b0.jpg?tbpicau=2026-12-03-05_afecb70ac24d6fbc12b7321412c4786a",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=92c2ef132659252da3171f0604a07206/cd11728b4710b91283c7fbf785fdfc03924522b0.jpg?tbpicau=2026-12-03-05_a76da59497dfb324753227c4fc8b97c0",
       "images": [
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=2f152ebbca5494ee87220f111df4e0e1/95cad1c8a786c917a3f5fd3d8f3d70cf3ac757c4.jpg?tbpicau=2026-11-25-05_4c3c250fbb6ec23813d1f87ef74c4f7a",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=0b01e1ff4c46f21fc9345c51c61f1a5d/95cad1c8a786c917a3f5fd3d8f3d70cf3ac757c4.jpg?tbpicau=2026-11-25-05_305675fc50552bbc9895a477c41dd7c8",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=c68af32a0f540923aa696376a258d1dc/cd11728b4710b91283c7fbf785fdfc03924522b0.jpg?tbpicau=2026-12-03-05_afecb70ac24d6fbc12b7321412c4786a",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=92c2ef132659252da3171f0604a07206/cd11728b4710b91283c7fbf785fdfc03924522b0.jpg?tbpicau=2026-12-03-05_a76da59497dfb324753227c4fc8b97c0",
           "width": null,
           "height": null
         },
         {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=7dee26051a6034a829e2b889fb1249d9/3bc79f3df8dcd1005e6a5725348b4710b8122fc4.jpg?tbpicau=2026-11-25-05_da1d94b6dbd3286bf6b549ff57518f7e",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e8f81d70adf81a4c2632eecbe7111164/3bc79f3df8dcd1005e6a5725348b4710b8122fc4.jpg?tbpicau=2026-11-25-05_1f124f3f78dc4bb3d3290f21ad7c36ee",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=44f52b0175fa828bd1239debcd1e41cd/0ef41bd5ad6eddc4a9111bff7fdbb6fd536633c4.jpg?tbpicau=2026-11-25-05_348b20f4f0df291d54af31ec99073182",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=c24c7364732ac65c67056471cbc9c32c/0ef41bd5ad6eddc4a9111bff7fdbb6fd536633c4.jpg?tbpicau=2026-11-25-05_b019a4c648e6a33f469ed0cc9dd1d1cb",
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=38084106fe0e7bec23da03e91f2eb9fa/564e9258d109b3de9d8bb1618abf6c81800a4c86.jpg?tbpicau=2026-12-03-05_a491a6d5d94a5ecb216c6348291564fa",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=63d9973ad78fa0ec7fc7660f16ac28d3/564e9258d109b3de9d8bb1618abf6c81800a4c86.jpg?tbpicau=2026-12-03-05_58f830110a47909702f5d4c5b4cd8f2c",
           "width": null,
           "height": null
         }
       ],
       "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
+      "collected_at": "2026-11-28T14:54:17Z",
       "time_source": "collection",
       "score": null,
-      "comment_count": 86,
+      "comment_count": 27,
       "tags": [
         "贴吧",
-        "GTA玩家整活晒打机环境",
-        "图拉丁吧"
+        "千问认领二创拟人形象",
+        "反deepseek吧"
       ],
-      "content_hash": "0e437cc90e3a7d10b85a3d1a1af32fb4f5187d25",
-      "image_hash": "477b9b8bda8e870b",
-      "image_id": "e280e00bdc1895e0",
+      "content_hash": "a6a0ca1d0278ca0680e436dc1281e3674ef4ad20",
+      "image_hash": "71e38e8e0c303446",
+      "image_id": "e93ad83776ab9d4e",
       "status": "active",
       "image_status": "ok",
       "image_http_status": 206,
-      "image_checked_at": "2026-11-22T23:06:03Z",
+      "image_checked_at": "2026-11-30T18:02:17Z",
       "image_error": null,
       "image_width": 580,
-      "image_height": 435,
-      "rank_score": 34.9,
+      "image_height": 1288,
+      "rank_score": 34.6,
       "rank_basis": "recency+comments",
-      "group_id": "3b4658eadaa2",
+      "group_id": "182001cea043",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -4742,6 +4281,55 @@
       "trending": []
     },
     {
+      "id": "tieba:adbc77b04ea22a88",
+      "content_type": "image",
+      "authenticity": "real",
+      "source": "tieba",
+      "source_id": "11232436389",
+      "source_name": "百度贴吧",
+      "community": "星穹铁道内鬼吧",
+      "title": "千问已认领其美少女形象。",
+      "summary": "希望把模型做好点吧，现在国模就ds能用",
+      "post_url": "https://tieba.baidu.com/p/11232436389",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=89db4a1d04a7d933bfa8e47b9d4ad194/367adab44aed2e730dbcf625c101a18b87d6fa66.jpg?tbpicau=2026-12-03-05_c0499e4524d18e2e2f11703a13a3d526",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc4168cca6fe9925cb0c6b5204932fe2/367adab44aed2e730dbcf625c101a18b87d6fa66.jpg?tbpicau=2026-12-03-05_228bfe0f781c895616e280b282bf88d9",
+      "images": [
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=89db4a1d04a7d933bfa8e47b9d4ad194/367adab44aed2e730dbcf625c101a18b87d6fa66.jpg?tbpicau=2026-12-03-05_c0499e4524d18e2e2f11703a13a3d526",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=bc4168cca6fe9925cb0c6b5204932fe2/367adab44aed2e730dbcf625c101a18b87d6fa66.jpg?tbpicau=2026-12-03-05_228bfe0f781c895616e280b282bf88d9",
+          "width": null,
+          "height": null
+        }
+      ],
+      "created_at": null,
+      "collected_at": "2026-11-28T14:54:17Z",
+      "time_source": "collection",
+      "score": null,
+      "comment_count": 24,
+      "tags": [
+        "贴吧",
+        "千问认领二创拟人形象",
+        "星穹铁道内鬼吧"
+      ],
+      "content_hash": "92aa0cd57045fb4aa641824cd21d03a433df0845",
+      "image_hash": "d4985d40c2c6c2c0",
+      "image_id": "fc0d4e777fe5306c",
+      "status": "active",
+      "image_status": "ok",
+      "image_http_status": 206,
+      "image_checked_at": "2026-11-30T18:02:17Z",
+      "image_error": null,
+      "image_width": 580,
+      "image_height": 1311,
+      "rank_score": 33.7,
+      "rank_basis": "recency+comments",
+      "group_id": "848d03e1f399",
+      "group_size": 1,
+      "related": [],
+      "source_stale": false,
+      "trending": []
+    },
+    {
       "id": "tieba:1e381781ca52dc84",
       "content_type": "image",
       "authenticity": "real",
@@ -4850,67 +4438,6 @@
       "related": [],
       "source_stale": false,
       "image_fallback": null,
-      "trending": []
-    },
-    {
-      "id": "tieba:6f9dc5c84c09e65b",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11210734621",
-      "source_name": "百度贴吧",
-      "community": "gta6吧",
-      "title": "发现一些有意思的彩蛋",
-      "summary": "崔佛也来雷奥奈达了",
-      "post_url": "https://tieba.baidu.com/p/11210734621",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=284f152b0f540923aa696376a259d1dc/cd11728b4710b9126d021df685fdfc03934522f3.jpg?tbpicau=2026-11-25-05_6f14588d594ca6ee06fe9ed650a8d156",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7c0709122659252da3171f0604a07206/cd11728b4710b9126d021df685fdfc03934522f3.jpg?tbpicau=2026-11-25-05_733d3f1b4df8696724e839243c4a4b35",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=284f152b0f540923aa696376a259d1dc/cd11728b4710b9126d021df685fdfc03934522f3.jpg?tbpicau=2026-11-25-05_6f14588d594ca6ee06fe9ed650a8d156",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=7c0709122659252da3171f0604a07206/cd11728b4710b9126d021df685fdfc03934522f3.jpg?tbpicau=2026-11-25-05_733d3f1b4df8696724e839243c4a4b35",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=975680e7cbb1cb133e693c1bed5556da/d100baa1cd11728be4ee672a8efcc3cec2fd2cf3.jpg?tbpicau=2026-11-25-05_853eef2b5d0de02a31cbd57c0eb0e3b0",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=b9b28f379ff9d72a1764121fe4115909/d100baa1cd11728be4ee672a8efcc3cec2fd2cf3.jpg?tbpicau=2026-11-25-05_59a0f313ac0a22e59330e26916e8d5c9",
-          "width": null,
-          "height": null
-        },
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=73c2a226941b0ef46ce89856edc451a1/afc379310a55b3193cc4687d05a98226cffc17fd.jpg?tbpicau=2026-11-25-05_e9a21a073f9da770d8247646ba0c8ab8",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=e1d1f016ff389b5038ffe250b50e94e0/afc379310a55b3193cc4687d05a98226cffc17fd.jpg?tbpicau=2026-11-25-05_24b81e07a4c230b20bf30cb2b0854d33",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 64,
-      "tags": [
-        "贴吧",
-        "GTA玩家整活晒打机环境",
-        "gta6吧"
-      ],
-      "content_hash": "e06c2fe852c367d9c4d0fdcff626b7b578845d4c",
-      "image_hash": "70ee30534808c8d0",
-      "image_id": "938f8f31e17ee95b",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-22T23:06:03Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 346,
-      "rank_score": 32.6,
-      "rank_basis": "recency+comments",
-      "group_id": "14d28eebee5d",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
       "trending": []
     },
     {
@@ -5467,55 +4994,6 @@
       "trending": []
     },
     {
-      "id": "tieba:39cab712dc9e3748",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11178352961",
-      "source_name": "百度贴吧",
-      "community": "gta6吧",
-      "title": "R星6部GTA地图面积对比图！罪城面积还是没有想像中那么大",
-      "summary": "",
-      "post_url": "https://tieba.baidu.com/p/11178352961",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=236304a8b003738dde4a0c2a831ab073/8a13632762d0f7030bedeed44efa513d2697c55f.jpg?tbpicau=2026-12-01-05_13dd5e4ea6ecf960ae45c6518ea0f7d9",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=677d0f0cd10a304e5222a2f8e1f3d6bb/8a13632762d0f7030bedeed44efa513d2697c55f.jpg?tbpicau=2026-12-01-05_e0082de2dd01086de04576e2d497924c",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=236304a8b003738dde4a0c2a831ab073/8a13632762d0f7030bedeed44efa513d2697c55f.jpg?tbpicau=2026-12-01-05_13dd5e4ea6ecf960ae45c6518ea0f7d9",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=677d0f0cd10a304e5222a2f8e1f3d6bb/8a13632762d0f7030bedeed44efa513d2697c55f.jpg?tbpicau=2026-12-01-05_e0082de2dd01086de04576e2d497924c",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-27T15:57:54Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 29,
-      "tags": [
-        "贴吧",
-        "吧友自制GTA6互动地图",
-        "gta6吧"
-      ],
-      "content_hash": "370f590df355441cf59ab74d0f76679dca9d2b6a",
-      "image_hash": "233193593830376c",
-      "image_id": "d02f38082aa33d2c",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-28T23:14:26Z",
-      "image_error": null,
-      "image_width": 579,
-      "image_height": 431,
-      "rank_score": 28.7,
-      "rank_basis": "recency+comments",
-      "group_id": "a6c69fa86e98",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
       "id": "tieba:13dea3780b4533b3",
       "content_type": "image",
       "authenticity": "real",
@@ -5621,6 +5099,55 @@
       "trending": []
     },
     {
+      "id": "tieba:39cab712dc9e3748",
+      "content_type": "image",
+      "authenticity": "real",
+      "source": "tieba",
+      "source_id": "11178352961",
+      "source_name": "百度贴吧",
+      "community": "gta6吧",
+      "title": "R星6部GTA地图面积对比图！罪城面积还是没有想像中那么大",
+      "summary": "",
+      "post_url": "https://tieba.baidu.com/p/11178352961",
+      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=236304a8b003738dde4a0c2a831ab073/8a13632762d0f7030bedeed44efa513d2697c55f.jpg?tbpicau=2026-12-01-05_13dd5e4ea6ecf960ae45c6518ea0f7d9",
+      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=677d0f0cd10a304e5222a2f8e1f3d6bb/8a13632762d0f7030bedeed44efa513d2697c55f.jpg?tbpicau=2026-12-01-05_e0082de2dd01086de04576e2d497924c",
+      "images": [
+        {
+          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=236304a8b003738dde4a0c2a831ab073/8a13632762d0f7030bedeed44efa513d2697c55f.jpg?tbpicau=2026-12-01-05_13dd5e4ea6ecf960ae45c6518ea0f7d9",
+          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=677d0f0cd10a304e5222a2f8e1f3d6bb/8a13632762d0f7030bedeed44efa513d2697c55f.jpg?tbpicau=2026-12-01-05_e0082de2dd01086de04576e2d497924c",
+          "width": null,
+          "height": null
+        }
+      ],
+      "created_at": null,
+      "collected_at": "2026-11-27T15:57:54Z",
+      "time_source": "collection",
+      "score": null,
+      "comment_count": 29,
+      "tags": [
+        "贴吧",
+        "吧友自制GTA6互动地图",
+        "gta6吧"
+      ],
+      "content_hash": "370f590df355441cf59ab74d0f76679dca9d2b6a",
+      "image_hash": "233193593830376c",
+      "image_id": "d02f38082aa33d2c",
+      "status": "active",
+      "image_status": "ok",
+      "image_http_status": 206,
+      "image_checked_at": "2026-11-28T23:14:26Z",
+      "image_error": null,
+      "image_width": 579,
+      "image_height": 431,
+      "rank_score": 26.6,
+      "rank_basis": "recency+comments",
+      "group_id": "a6c69fa86e98",
+      "group_size": 1,
+      "related": [],
+      "source_stale": false,
+      "trending": []
+    },
+    {
       "id": "tieba:ba0ecfe244ccb632",
       "content_type": "image",
       "authenticity": "real",
@@ -5664,55 +5191,6 @@
       "rank_score": 26.0,
       "rank_basis": "recency+comments",
       "group_id": "f30e7a96e8a1",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:58aa78c6443de118",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "11203260749",
-      "source_name": "百度贴吧",
-      "community": "ps5吧",
-      "title": "兄弟们晒下你们的打机环境",
-      "summary": "我已就绪",
-      "post_url": "https://tieba.baidu.com/p/11203260749",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=db59ceb5ef773912c4268569c8188675/62d0f703918fa0ec25a0ec05609759ee3d6ddb57.jpg?tbpicau=2026-11-25-05_aa7ed90448bfa82229b5407700c80215",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=ba508d76631f95caa6f590b4f92c0e03/62d0f703918fa0ec25a0ec05609759ee3d6ddb57.jpg?tbpicau=2026-11-25-05_b762b2ad33d45a77db02cf5298405a6f",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=db59ceb5ef773912c4268569c8188675/62d0f703918fa0ec25a0ec05609759ee3d6ddb57.jpg?tbpicau=2026-11-25-05_aa7ed90448bfa82229b5407700c80215",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=ba508d76631f95caa6f590b4f92c0e03/62d0f703918fa0ec25a0ec05609759ee3d6ddb57.jpg?tbpicau=2026-11-25-05_b762b2ad33d45a77db02cf5298405a6f",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 26,
-      "tags": [
-        "贴吧",
-        "GTA玩家整活晒打机环境",
-        "ps5吧"
-      ],
-      "content_hash": "3b62dc2950c0d4758a439a111ccb3cd4e1692393",
-      "image_hash": "a3a3a3a7f7cc4c38",
-      "image_id": "9a7785ec77e3065a",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-22T23:06:03Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 689,
-      "rank_score": 25.8,
-      "rank_basis": "recency+comments",
-      "group_id": "6a471a843168",
       "group_size": 1,
       "related": [],
       "source_stale": false,
@@ -6041,55 +5519,6 @@
       "rank_score": 21.2,
       "rank_basis": "recency+comments",
       "group_id": "684ae1af3e84",
-      "group_size": 1,
-      "related": [],
-      "source_stale": false,
-      "trending": []
-    },
-    {
-      "id": "tieba:82761d35c0effb33",
-      "content_type": "image",
-      "authenticity": "real",
-      "source": "tieba",
-      "source_id": "10985142913",
-      "source_name": "百度贴吧",
-      "community": "steam吧",
-      "title": "这够不够逆天",
-      "summary": "我感觉可以进十佳逆天打机环境排行榜",
-      "post_url": "https://tieba.baidu.com/p/10985142913",
-      "image_url": "https://tiebapic.baidu.com/forum/w%3D580/sign=3667a8c04cd162d985ee621421dea950/0c338744ebf81a4c65600acd912a6059252da660.jpg?tbpicau=2026-11-25-05_e3accf2c3dfaa60bba0d50214fc813d9",
-      "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=4971012f48f41bd5da53eaf661e1f0f6/0c338744ebf81a4c65600acd912a6059252da660.jpg?tbpicau=2026-11-25-05_283340e3003d8d1e393fec67ec65fe20",
-      "images": [
-        {
-          "url": "https://tiebapic.baidu.com/forum/w%3D580/sign=3667a8c04cd162d985ee621421dea950/0c338744ebf81a4c65600acd912a6059252da660.jpg?tbpicau=2026-11-25-05_e3accf2c3dfaa60bba0d50214fc813d9",
-          "thumbnail_url": "https://tiebapic.baidu.com/forum/w%3D720%3Bq%3D80/sign=4971012f48f41bd5da53eaf661e1f0f6/0c338744ebf81a4c65600acd912a6059252da660.jpg?tbpicau=2026-11-25-05_283340e3003d8d1e393fec67ec65fe20",
-          "width": null,
-          "height": null
-        }
-      ],
-      "created_at": null,
-      "collected_at": "2026-11-20T14:44:51Z",
-      "time_source": "collection",
-      "score": null,
-      "comment_count": 12,
-      "tags": [
-        "贴吧",
-        "GTA玩家整活晒打机环境",
-        "steam吧"
-      ],
-      "content_hash": "c0d44739e0dd0c6d77eaa87822c6aff83afd545e",
-      "image_hash": "e061e23f93b33b2b",
-      "image_id": "c915707d94a3e6d4",
-      "status": "active",
-      "image_status": "ok",
-      "image_http_status": 206,
-      "image_checked_at": "2026-11-22T23:06:03Z",
-      "image_error": null,
-      "image_width": 580,
-      "image_height": 773,
-      "rank_score": 20.1,
-      "rank_basis": "recency+comments",
-      "group_id": "f26755e2d1b1",
       "group_size": 1,
       "related": [],
       "source_stale": false,
